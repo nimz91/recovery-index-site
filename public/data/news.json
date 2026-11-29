@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "date": "2026-11-29",
+      "region": "World",
+      "topic": "Black mass",
+      "title": "EU to treat black mass as hazardous waste from 9 December, limiting exports outside the OECD",
+      "summary": "Citing the Financial Times, SMM reports that the EU is weighing stricter controls on exports of spent batteries. From 9 December, Brussels will classify black mass, the shredded battery material that carries metals such as cobalt and lithium, as hazardous waste, which restricts its export to non-OECD countries.",
+      "why": "India is not an OECD member, so Indian recyclers looking to European black mass to feed plants after India's own export ban are likely to find that supply harder to get.",
+      "source": "Financial Times via Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/HNW5UFHRQFI6SLKJ5ZLM7QRKNVLKWOZNO56QJLA-eu-weighs-stricter-controls-on-exports-of-waste-batteries"
+    },
     {
       "date": "2026-11-24",
       "region": "India",
@@ -390,16 +400,6 @@
       "why": "Lower Chinese payables set the benchmark Indian black mass sellers are quoted against, squeezing margins for recyclers that sell rather than refine.",
       "source": "SMM (Shanghai Metals Market)",
       "url": "https://news.metal.com/newscontent/4TE6NZYWDOWOGIJ5E3L6XQXRJBHI4F3OZBVENVA-smm-analysis-black-mass-payables-for-ternary-and-lco-dropped-in-october-lco-leading-amid-thin-trading"
-    },
-    {
-      "date": "2026-11-10",
-      "region": "World",
-      "topic": "Deals",
-      "title": "Rivian widens Redwood Materials deal to cover scrap, end-of-life packs and second-life storage",
-      "summary": "Redwood Materials will recycle Rivian's production scrap and retired EV batteries collected through Rivian's service centres, deciding pack by pack whether to reuse or recycle. An earlier April 2026 deal is already deploying 10 MWh of storage built from repurposed Rivian packs at its Normal, Illinois plant, and Redwood says it recovers over 95% of lithium, nickel, cobalt and copper.",
-      "why": "It shows the full-lifecycle OEM–recycler contract that Indian EV makers may need to meet battery EPR targets, combining reuse and recycling under one partner.",
-      "source": "Business Wire via Batteries News",
-      "url": "https://batteriesnews.com/rivian-and-redwood-materials-expand-partnership-to-span-the-lifecycle-of-the-battery/"
     }
   ]
 }
