@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "date": "2026-11-30",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "Queensland funds EcoBatt's A$60 million Brisbane battery recycling plant and a solar panel recycling expansion",
+      "summary": "EcoBatt has won a A$10 million Queensland government grant for an all-chemistry battery recycling plant at Hemmant in Brisbane, expected to divert more than 44,500 tonnes of battery waste a year, with a lithium battery shredding line of over 30,000 tonnes a year due to be commissioned in the fourth quarter of 2027. Pan Pacific Recycling has secured A$1.4 million to double solar panel recycling at its Crestmead plant, adding about 2,134 tonnes a year of diversion.",
+      "why": "Another state-funded shredding and black mass line in Australia adds non-Chinese processing capacity, a useful benchmark for how Indian recyclers and policymakers size battery and solar-panel recycling plants.",
+      "source": "pv magazine Australia (via Now.Solar)",
+      "url": "https://now.solar/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity-pv-magazine-australia/"
+    },
     {
       "date": "2026-11-29",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Indian module makers and recyclers preparing for MNRE's coming solar recycling guidelines can use this as a benchmark for what a commercial automated line delivers.",
       "source": "PV Tech",
       "url": "https://www.pv-tech.org/ecoprogretti-deploys-solar-module-recycling-plant-italy/"
-    },
-    {
-      "date": "2026-11-09",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "China's black mass payables fell through October, with LCO dropping hardest",
-      "summary": "SMM says the lithium payable for LCO black mass slid from above 70% to about 63% in October, while ternary black mass cobalt payables fell from 73.46% to 68.9% and lithium payables to 70.02%. The cuts followed a month in which lithium carbonate fell more than 20% and cobalt sulfate over 25%.",
-      "why": "Lower Chinese payables set the benchmark Indian black mass sellers are quoted against, squeezing margins for recyclers that sell rather than refine.",
-      "source": "SMM (Shanghai Metals Market)",
-      "url": "https://news.metal.com/newscontent/4TE6NZYWDOWOGIJ5E3L6XQXRJBHI4F3OZBVENVA-smm-analysis-black-mass-payables-for-ternary-and-lco-dropped-in-october-lco-leading-amid-thin-trading"
     }
   ]
 }
