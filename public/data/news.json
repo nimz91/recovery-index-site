@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "date": "2026-12-01",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "UNSW and DY New Energy work on a three-minute health test to sort retired EV batteries for reuse or recycling",
+      "summary": "UNSW researchers have AU$1.3 million from the TRaCE Lab to Market Fund to build a platform that estimates battery health in under three minutes per cell, with DY New Energy validating it on more than 500 batteries. Conventional testing takes around 10 hours and about AU$120 per EV pack; the team wants to bring that below AU$25 per pack, and lab tests have exceeded 90% accuracy across LFP, NCA and NMC cells.",
+      "why": "Cheap, fast grading of used packs decides how much goes to second life versus shredding, which affects black mass supply and margins for Indian battery recyclers.",
+      "source": "electrive",
+      "url": "https://www.electrive.com/2026/12/01/unsw-develops-three-minute-test-for-retired-ev-batteries/"
+    },
+    {
+      "date": "2026-12-01",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "China's terbium prices slide further as rare earth market stays weak",
+      "summary": "On 1 December terbium oxide fell by 100,000 yuan a tonne and terbium metal by 50,000 yuan, while Pr-Nd oxide eased by 500 yuan a tonne and dysprosium was flat, according to SMM. Gadolinium oxide rose 1,000 yuan a tonne, and SMM said downstream buying stayed limited, with deals concentrated at lower prices.",
+      "why": "Heavy rare earth prices set the value of magnet scrap, so the pullback matters for Indian magnet recyclers and for the economics of new magnet plants.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/B7SLRGJXBGTYXBGWDDRYFFTTFPTQ4SMYZGMVUNA-rare-earth-prices-remain-weak-terbium-series-declines-widen-further-pr-nd-edges-down-smm-rare-earth-daily-review"
+    },
     {
       "date": "2026-11-30",
       "region": "World",
@@ -380,26 +400,6 @@
       "why": "More Korean refining capacity that accepts black mass adds to the buyers Asian recyclers can sell to, a market Indian exporters are now shut out of.",
       "source": "SMM (Shanghai Metals Market)",
       "url": "https://news.metal.com/newscontent/E7BIVSEBJAQWN3A3R57CFWZZSI5C7NTKOZVYEPQ-ls-mnm-completes-ulsan-battery-materials-plant-with-black-mass-processing"
-    },
-    {
-      "date": "2026-11-11",
-      "region": "World",
-      "topic": "Battery recycling",
-      "title": "Germany's Tozero makes first delivery of recycled lithium carbonate under a long-term contract",
-      "summary": "Tozero shipped lithium carbonate from its Gendorf demonstration plant, sized for about 500 tonnes of battery waste a year, to ceramic-colour maker Botz under a binding supply deal. The startup aims to recover over 80% of the lithium in used batteries and sells mainly to construction, ceramics and lubricant buyers for now.",
-      "why": "It shows small black-mass refiners can earn early revenue from non-battery lithium buyers while working towards battery grade, a path open to Indian start-ups too.",
-      "source": "electrive",
-      "url": "https://www.electrive.com/2026/11/11/tozero-announces-first-delivery-of-recycled-lithium-carbonate-to-customers/"
-    },
-    {
-      "date": "2026-11-10",
-      "region": "World",
-      "topic": "Solar waste",
-      "title": "Ecoprogetti's automated solar panel recycling line is running in northern Italy",
-      "summary": "Ecoprogetti has supplied a fully automated module recycling line to a site in Sale, Italy, run by Raee.man, a subsidiary of Haiki+. The line can handle up to 120 panels an hour and has reported 94% uptime since it began operating in early 2025.",
-      "why": "Indian module makers and recyclers preparing for MNRE's coming solar recycling guidelines can use this as a benchmark for what a commercial automated line delivers.",
-      "source": "PV Tech",
-      "url": "https://www.pv-tech.org/ecoprogretti-deploys-solar-module-recycling-plant-italy/"
     }
   ]
 }
