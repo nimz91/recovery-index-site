@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "date": "2026-12-03",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "St George Mining signs a five-year, floor-priced offtake for Araxá rare earth carbonate with US-based Phoenix Tailings",
+      "summary": "From 1 January 2029, St George will sell at least 1,625 tonnes a year of TREO in mixed rare earth carbonate from its Araxá project in Brazil to Phoenix Tailings, with an option to raise this to 3,250 tonnes, on market-linked pricing with an undisclosed floor. SMM put Pr-Nd oxide at 738,500 yuan a tonne on 2 December, up from 596,500 yuan a year earlier.",
+      "why": "Price floors are becoming the norm in non-China rare earth supply deals, a reference point for Indian magnet and recycling projects trying to secure bankable feedstock and offtake terms.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/Z77B7RYBVB5ZP2KZIIWB7AMCM3OL2F4LYV4PU3Q-st-george-signs-us-offtake-for-arax%C3%A1-rare-earths-with-price-floor"
+    },
     {
       "date": "2026-12-01",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Indian shredders that sold black mass abroad must now find domestic refiners, which should shift payables and favour recyclers with their own hydrometallurgy capacity.",
       "source": "ANI",
       "url": "https://aninews.in/news/business/govt-bans-export-of-specified-lithium-ion-battery-waste-and-scrap-with-immediate-effect20261111110842/"
-    },
-    {
-      "date": "2026-11-10",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "LS MnM opens an Ulsan battery materials plant that can take black mass as well as MHP",
-      "summary": "The South Korean smelter completed the plant at its Onsan site on 10 November, with nickel sulfate capacity equal to 24,000 tonnes of contained nickel a year. It will also make cobalt sulfate, manganese sulfate and lithium hydroxide for precursor makers.",
-      "why": "More Korean refining capacity that accepts black mass adds to the buyers Asian recyclers can sell to, a market Indian exporters are now shut out of.",
-      "source": "SMM (Shanghai Metals Market)",
-      "url": "https://news.metal.com/newscontent/E7BIVSEBJAQWN3A3R57CFWZZSI5C7NTKOZVYEPQ-ls-mnm-completes-ulsan-battery-materials-plant-with-black-mass-processing"
     }
   ]
 }
