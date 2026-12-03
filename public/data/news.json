@@ -2,6 +2,26 @@
   "updated": "2026-12-03",
   "items": [
     {
+      "date": "2026-12-02",
+      "region": "India",
+      "topic": "Battery recycling",
+      "title": "Nupur Recyclers plans a ₹70 crore, 6,000-tonne LFP battery recycling plant at Sampla, Haryana",
+      "summary": "Nupur Recyclers says it will build a 6,000 MTPA hydrometallurgical plant for end-of-life lithium iron phosphate batteries on about 5 acres at Sampla, funded fully from internal accruals at an estimated ₹70 crore. It aims to start operations in Q4 FY27 and recover lithium carbonate, iron phosphate, graphite, copper and aluminium.",
+      "why": "It adds dedicated LFP capacity in north India just as LFP packs from e-buses, three-wheelers and storage start reaching end of life, giving producers another EPR outlet for a chemistry many recyclers find hard to make pay.",
+      "source": "Autocar Professional",
+      "url": "https://www.autocarpro.in/news/nupur-recyclers-plans-rs-70-crore-lfp-battery-recycling-plant-in-haryana-136321"
+    },
+    {
+      "date": "2026-12-03",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "China's magnet-scrap Pr-Nd edges up to 735-740 yuan/kg in thin trading",
+      "summary": "SMM's weekly review says Pr-Nd recovered from NdFeB scrap closed at 735-740 yuan/kg on 3 December after rising mid-week with Pr-Nd oxide, while scrap-derived dysprosium held at 1,240-1,260 yuan/kg and terbium at 5,600-5,800 yuan/kg. SMM expects prices to move sideways in the near term.",
+      "why": "Magnet-scrap payables in China set the benchmark Indian e-waste recyclers and magnet-recovery start-ups use to judge whether collecting motors and hard drives is worth it.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/CCEJ44IHBVMF7UUPF2VLSG3BPHNTAYVY7UYD2LY-scrap-pr-nd-stabilizes-before-rising-moves-sideways-with-thin-trading-smm-recycled-rare-earth-weekly-review"
+    },
+    {
       "date": "2026-12-03",
       "region": "World",
       "topic": "Rare earths",
@@ -380,26 +400,6 @@
       "why": "Firm heavy rare earth prices improve the economics of recovering magnets from Indian e-waste and motors, a segment the critical-mineral recycling scheme is meant to build up.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/LSUA6TMB6QCBH5VU6CKK5ZFLHQUGQJCPVM653SI-rare-earth-full-chain-recovery-and-rise-dysprosium-series-significantly-lead-the-gains-smm-rare-earth-weekly-review"
-    },
-    {
-      "date": "2026-11-12",
-      "region": "India",
-      "topic": "Deals",
-      "title": "COSMO AM&T and Carbon Resources plan a ₹40 billion LFP cathode plant in Andhra Pradesh",
-      "summary": "Andhra Pradesh's cabinet on 10 November approved a ₹40 billion plan by South Korea's COSMO AM&T and India's Carbon Resources for a battery materials plant at Naidupeta in Tirupati district. The first phase, targeted for mid-2028, would make 30,000 tonnes a year each of iron phosphate precursor and LFP cathode material, rising to 180,000 tonnes each (360,000 tonnes combined) by 2031.",
-      "why": "A large domestic LFP cathode maker would be a natural local buyer for lithium recovered by Indian recyclers, which matters more now that black mass can no longer be exported.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/WHJZJMSJAYGOUCZQ2JLHRDZ4ZUTWRW63WZE2FLI-cosmo-amt-and-carbon-resources-plan-inr-40-billion-lfp-materials-plant-in-india"
-    },
-    {
-      "date": "2026-11-11",
-      "region": "India",
-      "topic": "Black mass",
-      "title": "India bans exports of lithium-ion battery black mass with immediate effect",
-      "summary": "A DGFT notification moves battery waste and scrap under ITC (HS) code 85491400 from 'Free' to 'Prohibited' until further orders, covering unsorted scrap free of lead, cadmium and mercury, which the notice identifies as lithium-ion black mass. The change is limited to that category and is not a blanket ban on all battery material.",
-      "why": "Indian shredders that sold black mass abroad must now find domestic refiners, which should shift payables and favour recyclers with their own hydrometallurgy capacity.",
-      "source": "ANI",
-      "url": "https://aninews.in/news/business/govt-bans-export-of-specified-lithium-ion-battery-waste-and-scrap-with-immediate-effect20261111110842/"
     }
   ]
 }
