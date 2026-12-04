@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "date": "2026-12-04",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "EU opens an €18.8 million Horizon Europe call for better battery recycling processes",
+      "summary": "The EU's Horizon Europe programme opened a call on 3 December, under the BATT4EU partnership, with an indicative €18.8 million budget expected to fund two projects of about €9.4 million each. Projects must handle production scrap and mixed lithium-ion chemistries, recover battery-grade materials from black mass, and reach TRL 6–7, with applications due 31 March 2027.",
+      "why": "Public money in Europe is going into turning black mass into battery-grade material, the same refining step Indian recyclers need to master to meet recovery targets and win cell-maker customers.",
+      "source": "SMM (Shanghai Metals Market)",
+      "url": "https://news.metal.com/newscontent/AJVSCUVLIFHI4QVHL4HO5V32I2BU7DBKFJRLFEA-eu-opens-%E2%82%AC188-million-funding-call-for-battery-recycling-process-improvements"
+    },
     {
       "date": "2026-12-02",
       "region": "India",
@@ -390,16 +400,6 @@
       "why": "More refining capacity in Europe adds buyers for black mass just as India has banned its export, so Indian recyclers will be competing with hubs like this for feedstock and offtake partners rather than selling to them.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/65N3EUHFLPUCDNRIRY2WURG4JXMTG2KFJWLZ4YI-veolia-launches-french-battery-metals-recycling-facility-with-annual-black-mass-capacity-of-nearly-7000-tonnes"
-    },
-    {
-      "date": "2026-11-12",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "China's magnet-scrap prices hold at highs as dysprosium oxide climbs past 1.5 million yuan a tonne",
-      "summary": "SMM's weekly review puts Pr-Nd recovered from NdFeB scrap at 715–720 yuan/kg, recycled dysprosium at 1,230–1,250 yuan/kg and recycled terbium at 5,600–5,800 yuan/kg after successive gains. Dysprosium oxide rose sharply to 1.51–1.52 million yuan/mt and Pr-Nd oxide to 715,000–718,000 yuan/mt as of 12 November.",
-      "why": "Firm heavy rare earth prices improve the economics of recovering magnets from Indian e-waste and motors, a segment the critical-mineral recycling scheme is meant to build up.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/LSUA6TMB6QCBH5VU6CKK5ZFLHQUGQJCPVM653SI-rare-earth-full-chain-recovery-and-rise-dysprosium-series-significantly-lead-the-gains-smm-rare-earth-weekly-review"
     }
   ]
 }
