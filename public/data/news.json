@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-03",
+      "region": "World",
+      "topic": "Black mass",
+      "title": "China's LCO black mass payables keep climbing as LFP black mass prices turn up again",
+      "summary": "With lithium carbonate trading around 88,000 yuan a tonne on 3 December, SMM says LFP black mass prices resumed their rise this week, although actual deal prices moved up more slowly. Cobalt and lithium payables for LCO black mass kept rising quickly, and the ternary payable benchmark edged up slightly.",
+      "why": "Chinese payables are the main price reference for black mass, so the firmer trend for LCO and ternary material supports what Indian recyclers can expect for phone and laptop battery scrap.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/PF55I5Z7YTSD3PSGR2ANK653AYKD725YZLSZXNQ-smm-weekly-review-new-energy-hydrometallurgical-disassembly-recycling-this-week-salt-prices-drive-up-prices-market-transactions-mainly-based-on-rigid-demand"
+    },
     {
       "date": "2026-12-04",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "With black mass exports now banned, Indian recyclers and cell makers will be watching how Korea frees up gigafactory scrap from waste rules, a model India's own battery-waste regime may need.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/7HBWIP6MEFJSRRA3ZORPOYTTTYMVNU6YSKDQBVI-south-korea-plans-regulatory-exemptions-for-battery-production-scrap-recycling"
-    },
-    {
-      "date": "2026-11-12",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "Korean firms commit 650 billion won to rare-earth magnet plants ahead of US defence sourcing curbs",
-      "summary": "LS Cable & System will spend 350 billion won ($263 million) on a magnet plant in Gumi with more than 1,000 tonnes a year of capacity from 2028, while KMMI plans 300 billion won through 2030 for a 6,000-tonne plant in Pohang. The push comes before US rules from 1 January 2027 restrict China-sourced magnets across the whole defence supply chain.",
-      "why": "Non-Chinese magnet capacity is growing fast in Asia, which raises demand for traceable rare-earth feed, including recycled material that Indian magnet and e-waste recyclers could supply.",
-      "source": "The Korea Herald",
-      "url": "https://www.koreaherald.com/article/10935318"
     }
   ]
 }
