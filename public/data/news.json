@@ -2,6 +2,26 @@
   "updated": "2026-12-07",
   "items": [
     {
+      "date": "2026-12-05",
+      "region": "World",
+      "topic": "Solar waste",
+      "title": "Vietnam's Gia Lai province approves a 1,000-tonne-a-year solar panel recycling plant",
+      "summary": "Gia Lai has approved a VND30 billion ($1.15 million) project by NEX Trading and Services to recycle 1,000 tons of PV panels a year on a 0.9-hectare site in Quy Nhon Tay ward, recovering glass, aluminum, copper and silicon. Construction is due to begin in March 2027, with commercial operation targeted for March 2028.",
+      "why": "It shows provinces with large solar fleets building small module-recycling capacity ahead of the retirement wave, a template Indian solar states and recyclers can watch.",
+      "source": "Theinvestor via Now.Solar",
+      "url": "https://now.solar/2026/12/05/solar-panel-recycling-plant-to-take-shape-in-central-vietnam-theinvestor/"
+    },
+    {
+      "date": "2026-12-05",
+      "region": "World",
+      "topic": "Solar waste",
+      "title": "China's solar recyclers gear up as panel waste heads for about 20 million tonnes by 2040",
+      "summary": "A Gansu recycler says a 38-kg panel yields about 2.5 kg of aluminium, over 20 kg of glass, 1.5 kg of silicon, more than 200 g of copper and around 5 g of silver. China's PV industry association expects waste to peak after 2030 at about 1.4 million tonnes, with cumulative waste reaching roughly 20 million tonnes by 2040.",
+      "why": "India's own solar fleet faces the same retirement curve, and these per-panel yields give Indian recyclers a rough benchmark for module recovery economics.",
+      "source": "Xinhua",
+      "url": "https://english.news.cn/20261205/7ccefef2871e47bd867384e1cb98b0e8/c.html"
+    },
+    {
       "date": "2026-12-03",
       "region": "World",
       "topic": "Battery recycling",
@@ -380,26 +400,6 @@
       "why": "Producers buying EPR certificates face a higher risk that credits from weak recyclers get blocked, which should favour verified, high-capacity recyclers.",
       "source": "Reuters via Business Standard",
       "url": "https://www.business-standard.com/industry/news/india-orders-audit-of-electronic-waste-recyclers-to-catch-fake-compliance-126111300869_1.html"
-    },
-    {
-      "date": "2026-11-12",
-      "region": "World",
-      "topic": "Solar waste",
-      "title": "Australia cancels the tender for its $24.7 million national solar panel recycling pilot",
-      "summary": "Australia's environment department scrapped the procurement for the pilot without awarding a contract, after months of suspension over a complaint; the scheme was meant to collect up to 250,000 panels from up to 100 sites over 12 to 18 months. The minister has asked for urgent advice on next steps and says the government remains committed to a national pilot.",
-      "why": "It shows how slowly solar-waste take-back schemes can get off the ground, a useful caution as India's MNRE drafts its own module recycling guidelines.",
-      "source": "RenewEconomy",
-      "url": "https://reneweconomy.com.au/shocking-development-solar-recycling-pilot-in-chaos-as-government-cancels-failed-tender-process"
-    },
-    {
-      "date": "2026-11-13",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "US magnet recycler REEcycle clears an SEC hurdle for its planned Nasdaq listing via a SPAC",
-      "summary": "The SEC has declared effective the registration statement for REEcycle's merger with Hall Chadwick Acquisition Corp., a deal that values the Oklahoma rare-earth magnet recycler at about US$350 million plus a US$50 million earnout. Shareholders vote on 10 December, and REEcycle's first commercial plant is planned at roughly 160 tonnes a year of processing capacity.",
-      "why": "A public listing for a magnet-to-oxide recycler gives Indian investors and recyclers a live valuation benchmark for rare-earth recovery from end-of-life magnets.",
-      "source": "Hall Chadwick Acquisition Corp. via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/11/13/3402800/0/en/reecycle-holdings-inc-and-hall-chadwick-acquisition-corp-announce-sec-effectiveness-of-registration-statement-advancing-proposed-nasdaq-listing.html"
     }
   ]
 }
