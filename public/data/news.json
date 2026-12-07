@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "date": "2026-12-03",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "UN's first Global Batteries Monitor finds 43% of 2024's spent batteries went untracked",
+      "summary": "UNITAR's new monitor, covering 193 countries, estimates 15.6 million tonnes of batteries were discarded in 2024, of which 6.7 million tonnes were not documented as going to compliant treatment. It values the materials in that waste at about US$32 billion, including roughly US$19 billion of critical raw materials, and finds only 72 countries have dedicated waste-battery laws.",
+      "why": "It gives Indian recyclers and EPR planners a global baseline on how much battery feedstock leaks out of formal channels as volumes keep rising.",
+      "source": "UNITAR",
+      "url": "https://unitar.org/about/news-stories/press/unitar-documents-huge-surge-waste-batteries-evs-renewables-digital-technologies-boom"
+    },
     {
       "date": "2026-12-03",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "A public listing for a magnet-to-oxide recycler gives Indian investors and recyclers a live valuation benchmark for rare-earth recovery from end-of-life magnets.",
       "source": "Hall Chadwick Acquisition Corp. via GlobeNewswire",
       "url": "https://www.globenewswire.com/news-release/2026/11/13/3402800/0/en/reecycle-holdings-inc-and-hall-chadwick-acquisition-corp-announce-sec-effectiveness-of-registration-statement-advancing-proposed-nasdaq-listing.html"
-    },
-    {
-      "date": "2026-11-13",
-      "region": "World",
-      "topic": "Battery recycling",
-      "title": "South Korea plans regulatory exemptions to recycle more cathode and anode scrap from battery plants",
-      "summary": "At a 12 November meeting in Daejeon, South Korea's environment ministry said it will designate circular-economy zones with regulatory exemptions by the end of 2026 and back recycling trials through its regulatory sandbox in the first quarter of 2027. Companies asked for wider circular-resource eligibility so that production scrap now classed as waste faces lighter storage and transport rules.",
-      "why": "With black mass exports now banned, Indian recyclers and cell makers will be watching how Korea frees up gigafactory scrap from waste rules, a model India's own battery-waste regime may need.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/7HBWIP6MEFJSRRA3ZORPOYTTTYMVNU6YSKDQBVI-south-korea-plans-regulatory-exemptions-for-battery-production-scrap-recycling"
     }
   ]
 }
