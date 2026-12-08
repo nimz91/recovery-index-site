@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "region": "World",
+      "topic": "Black mass",
+      "title": "Korea's DRT ships its first mass-produced black mass from a 12,000-tonne Saemangeum plant",
+      "summary": "South Korean battery recycler DRT said on 7 December it had shipped its first mass-produced black mass from its plant in the Saemangeum Industrial Complex in Gunsan, whose first commercial line takes 12,000 tonnes of spent batteries a year. The company says its multistage pyrolysis cuts energy use and CO2 emissions by about 50% against a conventional rotary kiln, and it expects 7 billion to 7.5 billion won a year in toll-processing revenue.",
+      "why": "Adds Asian pre-treatment capacity built on pyrolysis, the same step Indian recyclers are scaling now that black mass can no longer be exported from India.",
+      "source": "The Elec",
+      "url": "https://www.thelec.net/news/articleView.html?idxno=16236"
+    },
     {
       "date": "2026-12-05",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Firmer prices outside China lift the value of the neodymium, praseodymium, dysprosium and terbium locked in scrap magnets, improving the case for Indian magnet-recycling projects.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/PXAAYYGKCZHFCN2HUXYCHRN5BK5SVWNUD4YUBDY-light-rare-earth-prices-rebound-intensive-regional-supply-chain-moves-smm-rare-earth-ex-china-weekly-review"
-    },
-    {
-      "date": "2026-11-13",
-      "region": "India",
-      "topic": "EPR",
-      "title": "CPCB orders state inspections of over 2,000 recyclers, 309 of them e-waste units, to catch fake EPR claims",
-      "summary": "A July order from the CPCB chairman, reported by Reuters, asked all states to inspect more than 2,000 recyclers, including 309 e-waste processors, checking machinery, plant trial runs and electricity use against claimed output. Units found with forged or manipulated paperwork can be blocked from generating EPR certificates, and Uttar Pradesh, home to about a third of e-waste recyclers, has lined up 33 of them for immediate audits.",
-      "why": "Producers buying EPR certificates face a higher risk that credits from weak recyclers get blocked, which should favour verified, high-capacity recyclers.",
-      "source": "Reuters via Business Standard",
-      "url": "https://www.business-standard.com/industry/news/india-orders-audit-of-electronic-waste-recyclers-to-catch-fake-compliance-126111300869_1.html"
     }
   ]
 }
