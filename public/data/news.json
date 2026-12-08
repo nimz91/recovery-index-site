@@ -4,6 +4,16 @@
     {
       "date": "2026-12-08",
       "region": "World",
+      "topic": "Rare earths",
+      "title": "China's Pr-Nd oxide climbs 5.8% in a month to 739,000 yuan a tonne",
+      "summary": "SMM says spot Pr-Nd oxide has risen a cumulative 5.8% from a 4 November low of 698,500 yuan/mt to 739,000 yuan/mt on 8 December. Brokers cited in the piece see widening supply gaps, with CITIC Securities projecting an 11,000 mt shortfall in 2026 and Goldman Sachs raising its 2027 deficit forecast to 6,900 mt.",
+      "why": "Firmer Pr-Nd prices lift the value of magnet scrap and recovered rare earths, improving the economics for Indian recyclers planning magnet and e-waste rare earth recovery.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/DRGRQ2TVQUC3HPYW3BMB36RH7RDOY7EIJK5L2SY-pr-nd-oxide-rises-nearly-6-in-over-a-month-robotics-and-minor-metal-trends-resonate-rare-earth-permanent-magnet-concept-gains-smm-flash"
+    },
+    {
+      "date": "2026-12-08",
+      "region": "World",
       "topic": "Black mass",
       "title": "Korea's DRT ships its first mass-produced black mass from a 12,000-tonne Saemangeum plant",
       "summary": "South Korean battery recycler DRT said on 7 December it had shipped its first mass-produced black mass from its plant in the Saemangeum Industrial Complex in Gunsan, whose first commercial line takes 12,000 tonnes of spent batteries a year. The company says its multistage pyrolysis cuts energy use and CO2 emissions by about 50% against a conventional rotary kiln, and it expects 7 billion to 7.5 billion won a year in toll-processing revenue.",
@@ -390,16 +400,6 @@
       "why": "It shows the plant scale and recovery rates solar recyclers are reaching abroad, a benchmark for India as MNRE drafts module recycling guidelines.",
       "source": "Resource Recycling",
       "url": "https://resource-recycling.com/e-scrap/2026/11/16/california-expansion-gives-solar-panel-recycling-national-reach/"
-    },
-    {
-      "date": "2026-11-15",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "Ex-China Pr-Nd oxide rises $4/kg in a week as dysprosium and terbium firm in Rotterdam",
-      "summary": "SMM's weekly ex-China assessment puts Pr-Nd oxide at $113–125/kg FOB, up $4/kg, with Pr-Nd alloy also up $4/kg at $130–144/kg FOB. In Rotterdam bonded warehouses, dysprosium oxide gained $50/kg to $3,400–4,200/kg and terbium oxide $100/kg to $7,500–8,300/kg.",
-      "why": "Firmer prices outside China lift the value of the neodymium, praseodymium, dysprosium and terbium locked in scrap magnets, improving the case for Indian magnet-recycling projects.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/PXAAYYGKCZHFCN2HUXYCHRN5BK5SVWNUD4YUBDY-light-rare-earth-prices-rebound-intensive-regional-supply-chain-moves-smm-rare-earth-ex-china-weekly-review"
     }
   ]
 }
