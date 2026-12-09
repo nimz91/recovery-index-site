@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "date": "2026-12-08",
+      "region": "India",
+      "topic": "Rare earths",
+      "title": "India's first rare earth magnet plant, Midwest Energy's ₹250 crore Bolarum unit, to start production on 14 December",
+      "summary": "Mines minister G Kishan Reddy said the Hyderabad-area plant, built for about ₹250 crore with NFTDC technology and IREL oxides, will begin making NdFeB magnets on 14 December, with 500 tonnes a year of first-phase capacity and commercial sales targeted from January 2027. Midwest holds a letter of intent for 1,200 tonnes a year under the ₹7,280 crore magnet scheme, which aims for 6,000 tonnes of domestic capacity.",
+      "why": "Domestic magnet output creates a local buyer for recycled NdFeB scrap and rare earth oxides, giving Indian e-waste and motor recyclers a reason to start recovering magnets.",
+      "source": "The Hans India (IANS)",
+      "url": "https://www.thehansindia.com/business/india-to-launch-1st-rare-earth-permanent-magnet-plant-on-dec-14-g-kishan-reddy-1149542"
+    },
+    {
+      "date": "2026-12-07",
+      "region": "World",
+      "topic": "Solar waste",
+      "title": "Five Japanese firms, including AGC and Kansai Electric, agree to turn old solar panels back into building glass",
+      "summary": "AGC, Kansai Electric, TRE Holdings, Tokuyama and Mitsui Fudosan signed a pact for what they call Japan's first panel-to-sheet-glass recycling demonstration, targeted within fiscal 2027, with recovered glass going into Mitsui Fudosan buildings. Japan's panel waste could reach about 500,000 tonnes a year, against sheet glass output of about 860,000 tonnes, and AGC estimates each tonne of cullet cuts 0.5-0.7 tonnes of CO2.",
+      "why": "Glass is most of a panel's weight, so a closed-loop glass buyer is the template Indian solar recyclers will need as the country's early installations reach end of life.",
+      "source": "Mitsui Fudosan (press release)",
+      "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_02/"
+    },
+    {
+      "date": "2026-12-08",
+      "region": "World",
+      "topic": "Policy",
+      "title": "Michigan bill would make vape makers pay at least $2 for every device returned for recycling",
+      "summary": "A four-bill Michigan Senate package led by SB 1242 would set up producer-run take-back for nicotine and cannabis vapes, with plans due to the state by 1 September 2027 and collection within 15 miles of 90% of residents. From 1 January 2028 vapes could be disposed of only through an approved programme; the bills have not yet been taken up in committee.",
+      "why": "Disposable vapes are a fast-growing source of small lithium-ion cells, and deposit-style EPR like this is a model India's battery rules have yet to apply to them.",
+      "source": "Resource Recycling",
+      "url": "https://resource-recycling.com/policy-now/2026/12/08/mi-vape-epr-bill-reaches-into-cannabis-market"
+    },
     {
       "date": "2026-12-08",
       "region": "World",
@@ -370,36 +400,6 @@
       "why": "Tighter collection rules in China shape global black mass and battery scrap flows, and offer a template as India builds its own battery EPR system.",
       "source": "SMM",
       "url": "https://news.metal.com/newscontent/KCAY6LTBPBKQEZBPFJX4HXA5STS2GRR3DZOIBWY-china-outlines-battery-recycling-measures-integrated-vehicle-and-battery-scrapping-digital-ids"
-    },
-    {
-      "date": "2026-11-17",
-      "region": "World",
-      "topic": "Battery recycling",
-      "title": "Two UK battery recycling projects using University of Leicester technology win £5.4 million",
-      "summary": "The £3.7 million STOCKMAN project will develop a hydrometallurgical route to recover lithium, nickel, cobalt and graphite, while the £1.7 million RECLAIM project, led by Ecoshred and Lithium Battery Recyclers, will trial direct recycling. Both are backed by the Battery Innovation Programme delivered by Innovate UK.",
-      "why": "Direct-recycling and graphite-recovery methods being funded abroad are options Indian recyclers can watch as they look to move beyond black mass.",
-      "source": "East Midlands Business Link",
-      "url": "https://eastmidlandsbusinesslink.co.uk/mag/featured/leicester-battery-recycling-projects-secure-5-4m"
-    },
-    {
-      "date": "2026-11-17",
-      "region": "World",
-      "topic": "Policy",
-      "title": "North Carolina bans lithium-ion batteries from landfills and most incinerators from 1 December",
-      "summary": "North Carolina's ban on sending lithium-ion batteries to landfills and most permitted incinerators starts on 1 December, pushing local programmes to take loose batteries and battery-containing devices at drop-off points. The state, which holds more than 80% of US lithium ore reserves in two counties, is also asking residents to keep batteries and electronics out of kerbside recycling bins.",
-      "why": "Disposal bans are a proven way to raise collection volumes, a lesson India's battery EPR system can use as it tries to pull spent cells away from the informal sector.",
-      "source": "Resource Recycling",
-      "url": "https://resource-recycling.com/e-scrap/2026/11/17/north-carolina-nears-battery-disposal-ban"
-    },
-    {
-      "date": "2026-11-16",
-      "region": "World",
-      "topic": "Solar waste",
-      "title": "US recycler SPR takes a fifth plant in California, lifting its capacity towards 6.5 million panels a year",
-      "summary": "Solar Panel Recycling has taken over a 42,000-square-foot site in Porterville, California, which will start at 1 million panels a year once retrofitted, with processing hoped for by February. With four other sites in North Carolina, Texas and Georgia, the company says its total capacity will reach 6.5 million panels a year and that it recovers at least 95% of the aluminium, glass and silver.",
-      "why": "It shows the plant scale and recovery rates solar recyclers are reaching abroad, a benchmark for India as MNRE drafts module recycling guidelines.",
-      "source": "Resource Recycling",
-      "url": "https://resource-recycling.com/e-scrap/2026/11/16/california-expansion-gives-solar-panel-recycling-national-reach/"
     }
   ]
 }
