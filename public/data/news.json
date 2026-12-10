@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-09",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "Israel opens the MILI battery recycling plant in the Negev, starting at about 3,500 tonnes a year",
+      "summary": "Vehicle importer Colmobil and recycler EMS Metals Refining have opened the MILI plant in the Neot Hovav industrial zone, built by Germany's URT, with initial capacity of about 3,500 tonnes a year and plans to reach up to 20,000 tonnes. About 100 million shekels (around €28 million) went into the project, with roughly 31 million shekels of state support.",
+      "why": "It shows how an importer-led model can build local recycling capacity fast once EV volumes arrive, a template Indian auto OEMs and dealers could follow as their EPR battery obligations grow.",
+      "source": "electrive",
+      "url": "https://electrive.com/2026/12/09/battery-recycling-plant-opens-in-israel"
+    },
+    {
+      "date": "2026-12-07",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "US EXIM raises its potential financing for HyProMag's Texas magnet recycling plant to US$144 million",
+      "summary": "HyProMag USA's updated, non-binding letter of interest from the US Export-Import Bank lifts potential support for its Northlake, Texas rare earth magnet facility from US$92 million to US$144 million, with repayment over up to ten years. Partner Mkango also completed a £7 million equity raise on 4 December to fund UK and German expansion.",
+      "why": "Western governments are putting cheap debt behind magnet-to-magnet recycling, the same segment India hopes to build out under its rare earth magnet and critical mineral recycling schemes.",
+      "source": "Business News Today",
+      "url": "https://business-news-today.com/mkango-secures-updated-144m-exim-letter-for-texas-rare-earth-magnet-project/"
+    },
     {
       "date": "2026-12-08",
       "region": "India",
@@ -380,26 +400,6 @@
       "why": "With copper concentrate scarce and global smelters adding e-scrap lines, demand for Indian PCB and copper-bearing scrap could firm over the next few years.",
       "source": "Resource Recycling",
       "url": "https://resource-recycling.com/e-scrap/2026/11/19/e-scrap-feedstock-competition-mixed-amid-investments/"
-    },
-    {
-      "date": "2026-11-18",
-      "region": "India",
-      "topic": "Battery recycling",
-      "title": "India's battery recyclers face a purity test as black mass must meet battery-grade specs",
-      "summary": "Indian black mass typically holds about 35% nickel and cobalt by weight against a Chinese benchmark of over 40%, PwC India says, while the critical mineral recycling scheme sets indicative purity benchmarks of at least 99% for lithium, nickel and cobalt salts. Producers of EV and portable batteries must use recycled material equal to at least 5% of a battery's dry weight in FY28, rising to 20% from FY31.",
-      "why": "With black mass exports now prohibited, recyclers' returns depend on refining it to grades that cell makers and the incentive scheme will accept.",
-      "source": "Outlook Business",
-      "url": "https://www.outlookbusiness.com/news/recovering-lithium-is-not-enough-indias-battery-recycling-industry-faces-a-quality-challenge"
-    },
-    {
-      "date": "2026-11-18",
-      "region": "World",
-      "topic": "Policy",
-      "title": "China's commerce ministry and eight other departments issue guidelines to build out recycling networks, including EV batteries",
-      "summary": "Released on 17 November, the guidelines cover collection and dismantling of retired traction batteries, solar modules and wind turbine blades, and call for joint scrapping of electric vehicles with their batteries and a study of digital IDs for traction batteries. China aims to have a recycling system with full collection networks by 2030, with makers encouraged to run collection systems matched to their sales.",
-      "why": "Tighter collection rules in China shape global black mass and battery scrap flows, and offer a template as India builds its own battery EPR system.",
-      "source": "SMM",
-      "url": "https://news.metal.com/newscontent/KCAY6LTBPBKQEZBPFJX4HXA5STS2GRR3DZOIBWY-china-outlines-battery-recycling-measures-integrated-vehicle-and-battery-scrapping-digital-ids"
     }
   ]
 }
