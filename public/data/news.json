@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "date": "2026-12-10",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "Ionic RareEarths raises about $8.4 million to push its Belfast magnet recycling plant",
+      "summary": "ASX-listed Ionic RareEarths has binding commitments for a placement of 31.1 million shares at $0.27 each, raising about $8.4 million. The money will advance its Belfast demonstration plant, which is meant to prove the technology for a planned 400-tonne-a-year commercial magnet recycling plant, alongside its Uganda and Brazil projects.",
+      "why": "Another magnet recycler moving from pilot to commercial scale shows the template Indian e-waste and motor-scrap recyclers can follow as India builds its own rare earth magnet supply chain.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/YQUAF6EA4GZYGOHBBTEIXV7LIU6BQGRLB7WEW3Q-ionic-rare-earths-raises-84m-for-magnet-recycling-and-global-expansion-plans"
+    },
     {
       "date": "2026-12-10",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Government money going into an indigenous recovery process matters for Indian recyclers now that black mass must be processed at home.",
       "source": "Social News XYZ via IANS",
       "url": "https://www.socialnews.xyz/2026/11/16/tdb-neoseekermetals-join-hands-to-scale-critical-minerals-recovery-from-e-waste"
-    },
-    {
-      "date": "2026-11-19",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "China's Pr-Nd oxide hits a monthly high as magnet-scrap prices climb with it",
-      "summary": "SMM's weekly review puts Pr-Nd oxide at 725,000–727,000 yuan/mt after an early-week dip to 715,000–718,000, while dysprosium oxide sits at 1.56–1.57 million yuan/mt and terbium oxide at 6.45–6.5 million. NdFeB scrap was quoted at 720–730 yuan/kg for Pr-Nd content, 1,230–1,250 yuan/kg for Dy and 5,600–5,800 yuan/kg for Tb.",
-      "why": "Scrap payables track oxide prices closely, so firmer Pr-Nd and Dy lift the value of magnets recovered from Indian e-waste and motors.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/HPLV6NBELCO5AQDNQYMMS4OASIEB5PKPMV2BZRQ-rare-earth-chain-continues-to-rise-pr-nd-hits-new-monthly-high-smm-rare-earth-weekly-review"
     }
   ]
 }
