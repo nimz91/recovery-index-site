@@ -2,6 +2,26 @@
   "updated": "2026-12-11",
   "items": [
     {
+      "date": "2026-12-09",
+      "region": "World",
+      "topic": "Black mass",
+      "title": "US NCM black mass payables drop to 71-75% as recyclers face feedstock shortages and trade barriers",
+      "summary": "Fastmarkets assessed US NCM black mass payables (exw USA) at 71-75% on 2 December, down from 98-103% on 26 August, while its CIF South Korea NCM payables slid from 103.13% in August to 79% in November. Speakers at its Shanghai recycling conference said production scrap, about 76% of recycling feed in 2026, should fall to about 30% by 2036 as end-of-life batteries take over.",
+      "why": "Falling payables abroad and a feed mix shifting to end-of-life packs signal where black mass prices and collection economics for Indian recyclers are heading.",
+      "source": "Fastmarkets",
+      "url": "https://www.fastmarkets.com/insights/feedstock-shortages-trade-barriers-weigh-on-global-battery-recycling-industry-wrf2026/"
+    },
+    {
+      "date": "2026-12-10",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "China's Pr-Nd from NdFeB magnet scrap edges up to 735-745 yuan/kg as trading stays thin",
+      "summary": "SMM's 10 December weekly review put Pr-Nd recovered from NdFeB scrap at 735-745 yuan/kg, inching up after oxide prices rose and then held steady. Deals stayed sparse as recyclers bought only for essential restocking and sellers held back, and SMM expects prices to consolidate in the near term.",
+      "why": "Scrap Pr-Nd prices near their highs set the value of magnet scrap that Indian e-waste and motor recyclers can recover or export.",
+      "source": "SMM (Shanghai Metals Market)",
+      "url": "https://news.metal.com/newscontent/UDDXTHLXYUVOLAFNBRGMECAW2SPRDBK3TWRC3HQ-scrap-pr-nd-slightly-raised-stabilizing-at-highs-with-weak-transactions-smm-recycled-rare-earth-weekly-review"
+    },
+    {
       "date": "2026-12-10",
       "region": "World",
       "topic": "Rare earths",
@@ -380,26 +400,6 @@
       "why": "It shows a major smelter buying into panel collection to lock in recycled silver and copper, a model Indian recyclers and module makers may need as MNRE drafts solar recycling rules.",
       "source": "PV Tech",
       "url": "https://www.pv-tech.org/solarcycle-korea-zinc-pedalpoint-recycling-merge-jupiter-us-recycling-platform/"
-    },
-    {
-      "date": "2026-11-18",
-      "region": "World",
-      "topic": "Battery recycling",
-      "title": "Germany's disruptive-innovation agency SPRIND takes a stake in battery recycler Cylib",
-      "summary": "SPRIND is investing an undisclosed amount in Cylib, whose water-based process recovers lithium from black mass with stated recovery rates of over 90% for lithium, graphite, nickel, cobalt and manganese. Cylib is building a hydrometallurgical plant in Dormagen, an EU Critical Raw Materials Act strategic project, and since September has run a black mass line at Wernberg-Köblitz designed for up to 10,000 tonnes a year.",
-      "why": "State equity in lithium-from-black-mass refining in Europe sets a benchmark for the hydrometallurgical capacity India now needs after banning black mass exports.",
-      "source": "electrive.com",
-      "url": "https://www.electrive.com/2026/11/18/cylib-opens-door-for-investment-by-german-federal-agency-for-disruptive-innovation/"
-    },
-    {
-      "date": "2026-11-16",
-      "region": "India",
-      "topic": "Critical minerals",
-      "title": "Technology Development Board backs Hyderabad's NeoSeekermetals to recover critical minerals from e-waste and battery scrap",
-      "summary": "The DST's Technology Development Board signed an agreement to fund a ₹20 crore project, with ₹10 crore approved from the government's RDI Fund as optionally convertible debt. NeoSeekermetals will use it to take its patented process for extracting critical minerals from e-waste and lithium-ion battery waste from TRL-5 to TRL-9.",
-      "why": "Government money going into an indigenous recovery process matters for Indian recyclers now that black mass must be processed at home.",
-      "source": "Social News XYZ via IANS",
-      "url": "https://www.socialnews.xyz/2026/11/16/tdb-neoseekermetals-join-hands-to-scale-critical-minerals-recovery-from-e-waste"
     }
   ]
 }
