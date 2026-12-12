@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "date": "2026-12-11",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "REEcycle makes its first mixed rare earth oxide from end-of-life magnets at its Duncan, Oklahoma demonstration plant",
+      "summary": "Independent lab tests showed about 92% net recovery and 98% oxide purity for neodymium, praseodymium, dysprosium and terbium recovered from old permanent magnets. The site is expected to make up to 12 tonnes a year of mixed oxide at full operation, after a $5.1 million Defense Production Act award.",
+      "why": "It shows US magnet-to-oxide recycling moving past the lab with defence money behind it, a benchmark for Indian recyclers eyeing magnet scrap under the critical mineral recycling scheme.",
+      "source": "Investing.com",
+      "url": "https://investing.com/news/company-news/reecycle-produces-rare-earth-oxide-at-oklahoma-facility-93CH-5082251"
+    },
     {
       "date": "2026-12-09",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "New domestic magnet makers will need neodymium and dysprosium feed, giving Indian recyclers that recover rare earths from magnet scrap and e-waste a potential home market.",
       "source": "The Pioneer",
       "url": "https://dailypioneer.com/india/coal-india-led-consortium-receives-loi-from-govt-to-set-up-rare-earth-permanent-manufacturing-facility"
-    },
-    {
-      "date": "2026-11-17",
-      "region": "World",
-      "topic": "Solar waste",
-      "title": "Korea Zinc and Solarcycle merge US recycling arms into a new platform, Jupiter",
-      "summary": "Korea Zinc will hold a majority stake in Jupiter, which combines its PedalPoint Recycling unit with US solar panel recycler Solarcycle across eight certified facilities and one million square feet of processing space. Recovered metals will be refined through Korea Zinc's plants, including its planned US$7.4 billion Project Crucible smelter in Tennessee, due to start production in 2029.",
-      "why": "It shows a major smelter buying into panel collection to lock in recycled silver and copper, a model Indian recyclers and module makers may need as MNRE drafts solar recycling rules.",
-      "source": "PV Tech",
-      "url": "https://www.pv-tech.org/solarcycle-korea-zinc-pedalpoint-recycling-merge-jupiter-us-recycling-platform/"
     }
   ]
 }
