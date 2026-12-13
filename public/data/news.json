@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "date": "2026-12-11",
+      "region": "India",
+      "topic": "E-waste",
+      "title": "ITU report holds up India's online EPR portal as a model but flags how little e-waste reaches formal recyclers",
+      "summary": "A new ITU report reviews India's E-Waste (Management) Rules, 2022, which cover 106 equipment categories and run registration, targets and certificate trading through CPCB's EPR portal. It cites official generation of 13.98 lakh tonnes in FY 2024-25 and notes that the headline 70.71% figure counts waste collected and processed, not metals actually recovered.",
+      "why": "International bodies are now benchmarking India's EPR system, and the gap between certificates and real collection is the weak point regulators and producers will be pressed on.",
+      "source": "The Policy Edge",
+      "url": "https://www.policyedge.in/p/itu-highlights-indias-digital-e-waste-system-and-the-challenge-of-getting-waste-to-recyclers"
+    },
+    {
+      "date": "2026-12-09",
+      "region": "World",
+      "topic": "Critical minerals",
+      "title": "EU names 19 more strategic raw material projects outside the bloc, 12 of them battery-related",
+      "summary": "The European Commission picked 19 projects in nine countries from 68 applications under the Critical Raw Materials Act; 12 cover battery materials, four are rare earth extraction and one is a recycling project. The EU now has 125 strategic projects, and the new overseas ones are expected to meet at least 35% of its projected 2030 demand for graphite, lithium and rare earths.",
+      "why": "Europe is locking in non-Chinese battery and rare earth supply with partner countries, a club India has yet to join as it builds its own critical-minerals pipeline.",
+      "source": "electrive",
+      "url": "https://www.electrive.com/2026/12/09/eu-designates-19-additional-strategic-raw-material-projects/"
+    },
     {
       "date": "2026-12-11",
       "region": "World",
@@ -380,26 +400,6 @@
       "why": "Chinese black mass payables set the reference that Indian recyclers and pre-processors price against, especially now that India has barred black mass exports.",
       "source": "SMM (Shanghai Metals Market)",
       "url": "https://news.metal.com/newscontent/QIUPKHC4UVHFPNXDVGW3LIIQFC43N5EXDLO4SZA-smm-weekly-review-new-energy-hydrometallurgical-disassembly-recycling-this-week-limited-black-mass-circulation-in-the-market-sluggish-transactions"
-    },
-    {
-      "date": "2026-11-20",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "Myanmar supplies about 80% of China's October rare earth oxide imports as volumes rise 32% on year",
-      "summary": "China imported 5,227 tonnes of unlisted rare earth oxides in October, up 4% from September and 32% from a year earlier, according to customs data compiled by SMM. Myanmar shipped 4,073 tonnes and Laos 1,037 tonnes, while mixed rare earth carbonate imports shrank to 50 tonnes, down 92% on year.",
-      "why": "With China's oxide feed resting on two neighbouring suppliers, any disruption there flows into Pr-Nd and magnet-scrap prices that set the economics of magnet recycling in India.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/en/newscontent/ZFEPTTFV7SFQDFQBG544RP7SIJ6MRHM4QNVMMTY-chinas-rare-earth-imports-surge-in-october-myanmar-dominates-supply"
-    },
-    {
-      "date": "2026-11-19",
-      "region": "India",
-      "topic": "Rare earths",
-      "title": "Coal India-led consortium gets an LoI for a 1,200-tonne rare earth magnet plant under the ₹7,280 crore scheme",
-      "summary": "The Ministry of Heavy Industries issued a Letter of Intent dated 19 November to a consortium of Coal India and NFTDC, declared the L2 bidder, for a sintered rare earth magnet facility with 1,200 tonnes of annual capacity over a seven-year term (two years of pre-construction, five of operation). The scheme, approved in November 2025 with a ₹7,280 crore outlay, aims for 6,000 tonnes a year of domestic magnet capacity and drew 20 bids.",
-      "why": "New domestic magnet makers will need neodymium and dysprosium feed, giving Indian recyclers that recover rare earths from magnet scrap and e-waste a potential home market.",
-      "source": "The Pioneer",
-      "url": "https://dailypioneer.com/india/coal-india-led-consortium-receives-loi-from-govt-to-set-up-rare-earth-permanent-manufacturing-facility"
     }
   ]
 }
