@@ -2,6 +2,16 @@
   "updated": "2026-12-15",
   "items": [
     {
+      "date": "2026-12-15",
+      "region": "India",
+      "topic": "Battery recycling",
+      "title": "N.A.N. Silox GreenMet adds ₹1,800 crore to its Andhra Pradesh battery recycling and cathode project",
+      "summary": "The 50:50 joint venture of N.A.N. GreenMet and Belgium's Silox signed an MoU with Andhra Pradesh at the CII Partnership Summit, lifting its proposed investment in the state to ₹3,200 crore. At full scale it plans 40,000 TPA of battery shredding, 20,000 TPA of hydrometallurgical processing and 20,000 TPA of pCAM/CAM output, with shredding and hydromet operations expected to start in 2027.",
+      "why": "An integrated shred-to-cathode plant of this size would give Indian battery recyclers and EPR-obligated producers a large domestic outlet for black mass and recovered lithium, nickel and cobalt, at a time when export of battery waste is restricted.",
+      "source": "Saur Energy",
+      "url": "https://www.saurenergy.com/solar-energy-news/andhra-pradesh-attracts-3200-crore-battery-recycling-and-cathode-materials-investment-12911472"
+    },
+    {
       "date": "2026-12-14",
       "region": "India",
       "topic": "Rare earths",
@@ -390,16 +400,6 @@
       "why": "A chemicals major exiting battery recycling shows how thin European margins have become, a signal for Indian recyclers weighing hydromet investment and export-linked strategies.",
       "source": "electrive",
       "url": "https://www.electrive.com/2026/11/23/aachen-startup-cylib-acquires-basfs-battery-recycling-business/"
-    },
-    {
-      "date": "2026-11-23",
-      "region": "World",
-      "topic": "Policy",
-      "title": "EU Commission weighs a levy on uncollected e-waste to raise about €15 billion a year for its budget",
-      "summary": "The European Commission is considering a levy on waste electrical and electronic equipment that goes uncollected, as a new source of revenue for the EU budget. Dubbed an 'E-Waste-Tax', it is expected to raise roughly €15 billion a year.",
-      "why": "A budget levy tied to collection shortfalls would push EU states to tighten WEEE take-back, which shapes the export markets and compliance models Indian producers and recyclers benchmark against.",
-      "source": "Lebensmittel Zeitung",
-      "url": "https://lebensmittelzeitung.net/politik/nachrichten/elektroschrott-eu-kommission-plant-abgabe-auf-elektroaltgeraete-194410"
     }
   ]
 }
