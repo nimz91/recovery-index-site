@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "date": "2026-12-14",
+      "region": "India",
+      "topic": "Rare earths",
+      "title": "Midwest Energy opens India's first sintered NdFeB magnet plant in Hyderabad and plans 5,000 more tonnes by 2029",
+      "summary": "The Hyderabad unit starts with 500 tonnes a year of installed capacity, and the company plans to spend about ₹25 billion ($271 million) adding 2,000 tonnes in Telangana and 3,000 tonnes in Maharashtra by 2029. Its magnets currently sell at a 25% to 30% premium to Chinese prices, with feedstock imported from Indonesia and Sri Lanka and none sourced from China.",
+      "why": "A domestic magnet maker creates a local buyer for recycled neodymium and praseodymium, which matters for Indian recyclers looking to recover rare earths from e-waste and EV motors.",
+      "source": "Reuters via Business Standard",
+      "url": "https://www.business-standard.com/companies/news/midwest-energy-to-add-5-000-tonnes-of-rare-earth-magnet-capacity-by-2029-126121400598_1.html"
+    },
     {
       "date": "2026-12-11",
       "region": "India",
@@ -390,16 +400,6 @@
       "why": "A budget levy tied to collection shortfalls would push EU states to tighten WEEE take-back, which shapes the export markets and compliance models Indian producers and recyclers benchmark against.",
       "source": "Lebensmittel Zeitung",
       "url": "https://lebensmittelzeitung.net/politik/nachrichten/elektroschrott-eu-kommission-plant-abgabe-auf-elektroaltgeraete-194410"
-    },
-    {
-      "date": "2026-11-19",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "China's LFP black mass eases with lithium carbonate near 91,000 yuan a tonne, while ternary payables hold",
-      "summary": "Lithium carbonate traded sideways at around 91,000 yuan per tonne as of 19 November, and LFP black mass prices slipped slightly with it, though grinding plants resisted selling cheaply. Ternary black mass payables were broadly stable, LCO black mass tracked cobalt and lithium salts, and overall trading stayed thin as loss-making hydrometallurgy buyers held back.",
-      "why": "Chinese black mass payables set the reference that Indian recyclers and pre-processors price against, especially now that India has barred black mass exports.",
-      "source": "SMM (Shanghai Metals Market)",
-      "url": "https://news.metal.com/newscontent/QIUPKHC4UVHFPNXDVGW3LIIQFC43N5EXDLO4SZA-smm-weekly-review-new-energy-hydrometallurgical-disassembly-recycling-this-week-limited-black-mass-circulation-in-the-market-sluggish-transactions"
     }
   ]
 }
