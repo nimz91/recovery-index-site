@@ -2,6 +2,16 @@
   "updated": "2026-12-16",
   "items": [
     {
+      "date": "2026-12-15",
+      "region": "World",
+      "topic": "Policy",
+      "title": "European Commission proposes overhaul of EU waste and recycling rules to keep more critical minerals in the bloc",
+      "summary": "On 15 December the Commission proposed common EU criteria for waste, by-products and end-of-life products, so companies no longer deal with 27 different sets of national rules, and set out steps to collect and recycle more battery black mass. Recycled materials have stayed at about 12% of the EU economy for around 15 years, and more than 60% of the bloc's e-waste is not collected.",
+      "why": "The EU already bars black mass exports to non-OECD countries, and a push to recycle more e-waste and battery waste at home points to tighter global competition for feedstock that Indian recyclers and policymakers should watch.",
+      "source": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/european-commission-proposes-recycling-rules-142643213.html"
+    },
+    {
       "date": "2026-12-16",
       "region": "India",
       "topic": "Critical minerals",
@@ -390,16 +400,6 @@
       "why": "A European feedstock glut and falling black mass prices shape the market Indian recyclers now serve at home after the black mass export ban, and show the risk of building capacity ahead of scrap supply.",
       "source": "Fraunhofer ISI",
       "url": "https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-recycling_europa_kapazitaeten_bedarf_update_2026.html"
-    },
-    {
-      "date": "2026-11-24",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "Fortum produces its first battery-grade recycled nickel, cobalt and lithium samples for customers in Finland",
-      "summary": "Fortum has sent customers samples of battery-grade cobalt sulfate, nickel sulfate and lithium hydroxide from a pilot campaign at its Harjavalta site, and is in offtake talks with potential buyers. The planned NEXT HYDROMET expansion would treat 3,000 tonnes of black mass a year, enough for about 138,000 EVs, with operations estimated to start in 2029 and €86.4 million of Business Finland support approved.",
-      "why": "It shows European hydrometallurgy moving from black mass to sellable battery chemicals, the step Indian recyclers must now master at home after the black mass export ban.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/6K4OQB3MMZMA6DTVEFDSLBENVANXLQN2AXMQW5Q-finlands-fortum-produces-first-customer-samples-of-recycled-battery-grade-cobalt-sulfate"
     }
   ]
 }
