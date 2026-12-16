@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-16",
+      "region": "India",
+      "topic": "Critical minerals",
+      "title": "G20's Doral Declaration backs critical-minerals recycling and urban mining, echoing India's Johannesburg proposal",
+      "summary": "The leaders' declaration from the Miami G20 summit encourages G20 work on critical minerals circularity in recycling and secondary supply, including urban mining, and was endorsed by the members plus 17 guest nations. India's Foreign Secretary Vikram Misri said this carries forward PM Modi's 2025 call for joint recycling centres in the Global South and cooperation on battery scrap trade.",
+      "why": "A G20 push on secondary supply strengthens the policy case for India's recycling incentive scheme and could open cross-border partnerships for Indian battery and e-waste recyclers.",
+      "source": "IANS",
+      "url": "https://ianslive.in/g20-declaration-takes-forward-pm-modis-johannesburg-proposal-on-critical-minerals-recycling-india--20261216063004"
+    },
+    {
+      "date": "2026-12-15",
+      "region": "India",
+      "topic": "Black mass",
+      "title": "Black mass export ban exposes India's gap in refining battery-grade materials, says Down To Earth",
+      "summary": "After DGFT's 10 November notification moved lithium-ion battery waste and scrap to the prohibited export list, the analysis notes 57 recyclers on CPCB's battery EPR portal reported combined registered capacity of 517,000 tonnes a year as of July, far above actual throughput. NITI Aayog estimates India had only about 36,000 tonnes of end-of-life lithium-ion batteries in 2025.",
+      "why": "With exports shut, the value of Indian black mass now depends on domestic refiners that can reach battery-grade purity.",
+      "source": "Down To Earth",
+      "url": "https://downtoearth.org.in/renewable-energy/export-restrictions-highlight-indias-struggle-to-refine-battery-grade-materials"
+    },
     {
       "date": "2026-12-15",
       "region": "India",
@@ -380,26 +400,6 @@
       "why": "It shows European hydrometallurgy moving from black mass to sellable battery chemicals, the step Indian recyclers must now master at home after the black mass export ban.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/6K4OQB3MMZMA6DTVEFDSLBENVANXLQN2AXMQW5Q-finlands-fortum-produces-first-customer-samples-of-recycled-battery-grade-cobalt-sulfate"
-    },
-    {
-      "date": "2026-11-24",
-      "region": "India",
-      "topic": "Deals",
-      "title": "Attero plans about ₹3,000 crore over five years to scale e-waste and battery recycling",
-      "summary": "Attero CEO Nitin Gupta said the recycler will invest about INR 30 billion over five years, with roughly 40% going to lithium and nickel, and aims to lift annual e-waste capacity from about 225,000 tonnes to 1 million tonnes within four years. It also plans to grow lithium and battery recycling about five-fold, with new plants in Bengaluru (about 60,000 tonnes of e-waste a year) and Andhra Pradesh.",
-      "why": "A capacity jump of this size from India's largest organised recycler would deepen competition for e-waste and battery feedstock and for EPR certificates.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/BM55SWXOLHP3BEKQHHZYGQSIFDBVUKW6ZTKCZNY-indias-attero-plans-to-invest-inr-30-billion-to-expand-critical-mineral-recycling"
-    },
-    {
-      "date": "2026-11-23",
-      "region": "World",
-      "topic": "Deals",
-      "title": "BASF sells its battery recycling business, including the Schwarzheide black mass plant, to start-up Cylib",
-      "summary": "Aachen-based Cylib is taking over BASF's European and North American battery recycling activities, including the Schwarzheide black mass plant that can handle up to 15,000 tonnes of batteries and scrap a year, at an undisclosed price. Closing is expected in the second or third quarter of 2027, subject to regulatory approval.",
-      "why": "A chemicals major exiting battery recycling shows how thin European margins have become, a signal for Indian recyclers weighing hydromet investment and export-linked strategies.",
-      "source": "electrive",
-      "url": "https://www.electrive.com/2026/11/23/aachen-startup-cylib-acquires-basfs-battery-recycling-business/"
     }
   ]
 }
