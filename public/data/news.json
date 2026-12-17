@@ -2,6 +2,26 @@
   "updated": "2026-12-17",
   "items": [
     {
+      "date": "2026-12-15",
+      "region": "India",
+      "topic": "E-waste",
+      "title": "Ministry of Mines-led drive collects about 135 tonnes of e-waste from government offices",
+      "summary": "A nationwide collection drive run by JNARDDC Nagpur with the Material Recycling Association of India from 2 to 31 October gathered 31,656 e-waste items weighing 1,34,923 kg, valued at about ₹1.22 crore. It ran at 96 of the 147 locations approached under Special Campaign 6.0.",
+      "why": "Government offices hold a sizeable stock of old electronics, and drives like this send it into formal recycling channels instead of informal scrap markets.",
+      "source": "PIB",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349793&reg=1&lang=1"
+    },
+    {
+      "date": "2026-12-17",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "South Korea breaks ground on a 600-tonne LFP battery recycling demonstration plant in Pohang",
+      "summary": "Korea Environment Corporation and Pohang City started building a KRW 17.51 billion LFP recycling facility on 16 December, sized for 600 tonnes of battery packs a year and due for completion in November 2027. It will shred and heat-treat packs into black mass, then recover lithium compounds by leaching and purification.",
+      "why": "LFP packs are hard to recycle profitably, so state-backed lithium recovery pilots like this one are a useful benchmark for Indian recyclers facing growing LFP volumes.",
+      "source": "SMM (Shanghai Metals Market)",
+      "url": "https://news.metal.com/newscontent/J74YDWXX5SNGBN5DKNOTIYQFEBOBJHW4PVJWAUQ-pohang-begins-construction-of-lfp-battery-recycling-facility-with-600-tonne-annual-capacity"
+    },
+    {
       "date": "2026-12-17",
       "region": "World",
       "topic": "Rare earths",
@@ -380,26 +400,6 @@
       "why": "It shows how panchayat-level collection with Haritha Karma Sena workers can pull household e-waste into the authorised channel that EPR recyclers depend on.",
       "source": "Onmanorama",
       "url": "https://www.onmanorama.com/news/kerala/2026/11/26/wayanad-moves-closer-to-e-waste-free-status-after-district-wide-collection-drive.html"
-    },
-    {
-      "date": "2026-11-27",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "Dysprosium oxide export price climbs to $328/kg, past its February peak, as China supply stays tight",
-      "summary": "Dysprosium oxide FOB China rose 1.5% in the week to $328/kg on 25 November, above the $327/kg high of 25 February, and terbium oxide rose 5.0% to $1,252/kg. Inside China, dysprosium oxide reached 1,610 yuan/kg on 26 November, up 14.2% since 23 October.",
-      "why": "Rising heavy rare earth prices lift the value of magnet scrap and strengthen the case for India's planned magnet recycling and manufacturing capacity.",
-      "source": "SMM (Shanghai Metals Market)",
-      "url": "https://news.metal.com/newscontent/Q3VQJITTAIEFEUIJY2HRGGIYBX6XHDOJQOWEMVA-dysprosium-export-price-tops-february-peak-on-tight-china-supply"
-    },
-    {
-      "date": "2026-11-26",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "UK recycler Altilium signs LOI to supply recycled nickel MHP to Marubeni and POSCO HY Clean Metal",
-      "summary": "Altilium signed a non-binding letter of intent to supply mixed hydroxide precipitate recovered from end-of-life EV batteries in the UK to Marubeni and POSCO HY Clean Metal. Its ACT3 plant under construction in Plymouth is designed to recycle 24,000 EV batteries a year and make about 5,200 tonnes of nickel MHP.",
-      "why": "Offtake deals for intermediate products like MHP are a route Indian black mass processors could follow to reach Korean and Japanese cathode supply chains.",
-      "source": "The EV Report",
-      "url": "https://theevreport.com/altilium-marubeni-posco-hy-clean-metal-mhp-loi"
     }
   ]
 }
