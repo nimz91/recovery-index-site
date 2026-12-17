@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-17",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "Belfast council planners back Ionic Technologies' rare earth magnet recycling plant",
+      "summary": "Belfast City Council's planning committee on 15 December endorsed granting full planning permission for Ionic Technologies' magnet recycling and rare earth separation facility in Titanic Quarter, 11 weeks after the application was validated. The plant is designed to process 1,200 tonnes a year of end-of-life magnets and scrap into about 400 tonnes a year of separated rare earth oxides, including NdPr, Dy and Tb; full permission still awaits a formal decision notice and a judicial review period.",
+      "why": "A permitted non-Chinese route from magnet scrap to separated oxides sets a reference point for Indian firms planning to recover rare earths from e-waste motors and drives under the critical minerals recycling scheme.",
+      "source": "Kalkine Media (Ionic Rare Earths ASX announcement)",
+      "url": "https://kalkinemedia.com/au/news/announcements/ionic-rare-earths-secures-planning-approval-from-belfast-city-council-for-magnet-recycling-facility-on-december-15-2026"
+    },
     {
       "date": "2026-12-15",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Offtake deals for intermediate products like MHP are a route Indian black mass processors could follow to reach Korean and Japanese cathode supply chains.",
       "source": "The EV Report",
       "url": "https://theevreport.com/altilium-marubeni-posco-hy-clean-metal-mhp-loi"
-    },
-    {
-      "date": "2026-11-25",
-      "region": "World",
-      "topic": "Battery recycling",
-      "title": "Fraunhofer ISI: Europe's announced battery recycling capacity now far outruns the scrap available to feed it",
-      "summary": "Fraunhofer ISI puts Europe's current battery return volume at about 110–150 kt a year, rising to 240–320 kt by 2030 after cutting its earlier 2030 forecast of more than 400 kt by around one-third, while announced pretreatment capacity reaches just under 750 kt a year by 2030. Installed refining capacity is only around 200 kt a year against more than 800 kt announced, and black mass prices for some chemistries have fallen by over 50%.",
-      "why": "A European feedstock glut and falling black mass prices shape the market Indian recyclers now serve at home after the black mass export ban, and show the risk of building capacity ahead of scrap supply.",
-      "source": "Fraunhofer ISI",
-      "url": "https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-recycling_europa_kapazitaeten_bedarf_update_2026.html"
     }
   ]
 }
