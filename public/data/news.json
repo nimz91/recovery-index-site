@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-16",
+      "region": "World",
+      "topic": "Deals",
+      "title": "US battery recycler Aqua Metals signs letter of intent for an all-stock reverse merger with immuno-oncology firm Subtractiv",
+      "summary": "Aqua Metals' 8-K filing says Subtractiv Therapeutx would be valued at $750 million pre-money, leaving Subtractiv holders with 97.5% of the combined company and current Aqua Metals holders with 2.5%. Aqua Metals will also lend Subtractiv up to $1.0 million through a bridge note, starting with a $500,000 advance.",
+      "why": "A listed Western recycler effectively leaving the business is a reminder to Indian recyclers and investors of how hard battery-recycling economics have been outside China.",
+      "source": "US SEC (Aqua Metals Form 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926040093/aqms20261216_8k.htm"
+    },
+    {
+      "date": "2026-12-17",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "China's Pr-Nd from NdFeB magnet scrap slips to 725-735 yuan/kg as trading stalls",
+      "summary": "SMM's weekly review puts recycled Pr-Nd at 725-735 yuan/kg, with dysprosium at 1,240-1,260 yuan/kg and terbium at 5,600-5,800 yuan/kg, as falling Pr-Nd oxide prices dragged scrap lower. Suppliers held back from selling and SMM expects scrap prices to stay weak in the short term.",
+      "why": "Magnet-scrap prices set what Indian e-waste and motor recyclers can earn from recovered NdFeB, now that domestic magnet makers are starting up.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/SGGBHTAU5UCVQ2TBRPBL2ARPC34RPSOHISZZAFA-scrap-prices-edge-down-trading-in-stalemate-with-weak-transactions-smm-recycled-rare-earth-weekly-review"
+    },
     {
       "date": "2026-12-15",
       "region": "India",
@@ -380,26 +400,6 @@
       "why": "Chinese payables set the benchmark that Indian recyclers and black mass buyers price against, and the gap between LFP and ternary material affects which battery scrap is worth collecting.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/QOMNH42RB6P3L236AK2S2O5ZQZ7J7ZONY3FLT6Q-smm-weekly-review-new-energy-hydrometallurgical-disassembly-recycling-this-week-market-shows-clear-divergence-influenced-by-salt-end"
-    },
-    {
-      "date": "2026-11-26",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "China's NdFeB scrap prices hold near highs, with Pr-Nd at 730-735 yuan/kg",
-      "summary": "Recycled Pr-Nd from magnet scrap closed the week at 730-735 yuan/kg, with dysprosium at 1,240-1,260 yuan/kg and terbium at 5,600-5,800 yuan/kg. Prices rose early in the week alongside Pr-Nd oxide and then levelled off as recyclers bought only for immediate needs and sellers held stock back.",
-      "why": "Magnet-scrap prices show what end-of-life motors and drives are worth, a key input for Indian e-waste recyclers weighing rare earth recovery.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/O6TNWK2K5IUOVGNWWSLP7VOV7WPXPO4LREE44NA-scrap-pr-nd-rises-then-stabilizes-consolidates-at-highs-with-thin-trading-smm-recycled-rare-earth-weekly-review"
-    },
-    {
-      "date": "2026-11-26",
-      "region": "India",
-      "topic": "E-waste",
-      "title": "Wayanad gathers about 103 tonnes of e-waste in a district-wide drive ahead of an e-waste-free declaration",
-      "summary": "Kerala's Wayanad district collected 102.85 tonnes of electronic waste from homes, offices, institutions and government departments across all 23 grama panchayats and three municipalities. The material has gone to authorised agencies for processing, and the district is due to be formally declared e-waste-free.",
-      "why": "It shows how panchayat-level collection with Haritha Karma Sena workers can pull household e-waste into the authorised channel that EPR recyclers depend on.",
-      "source": "Onmanorama",
-      "url": "https://www.onmanorama.com/news/kerala/2026/11/26/wayanad-moves-closer-to-e-waste-free-status-after-district-wide-collection-drive.html"
     }
   ]
 }
