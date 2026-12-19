@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "date": "2026-12-18",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "Ex-China terbium oxide climbs $15/kg to $1,169-1,245/kg as light rare earth prices ease",
+      "summary": "SMM's weekly review puts terbium oxide FOB at $1,169-1,245/kg, up $15/kg on the week, while neodymium oxide CIF Rotterdam slipped $5/kg to $162-172/kg. Pr-Nd oxide FOB edged down $1/kg to $111-130/kg, widening the gap between heavy and light rare earths.",
+      "why": "Heavy rare earths recovered from magnet scrap are gaining value fastest, which shapes the economics of India's planned magnet and e-waste recycling lines.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/FS4VMQ4MJYNULITOULTNMDTKR6ALQVFV4N4QQWI-smm-rare-earth-weekly-price-divergence-between-light-and-heavy-rare-earths-ex-china-recycling-and-strategic-projects-advance-intensively"
+    },
     {
       "date": "2026-12-16",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Europe building scrap-to-oxide capacity outside China raises competition for end-of-life motors and hard drives, the same feedstock Indian magnet recyclers will need under the new magnet scheme.",
       "source": "Reuters via Mining.com.au",
       "url": "https://mining.com.au/rare-earth-recycler-cyclic-materials-to-expand-into-europe-and-asia"
-    },
-    {
-      "date": "2026-11-26",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "China's black mass market splits: LFP quotes fall with lithium while ternary and LCO payables edge up",
-      "summary": "Lithium carbonate slid to around 86,000 yuan a tonne by 26 November, dragging LFP black mass quotes lower, though deals fell by less as cost-supported processors held back. Ternary payables rose slightly as some hydrometallurgical plants paid up to fill long-term contracts, and LCO payables also climbed amid thin, contested trading.",
-      "why": "Chinese payables set the benchmark that Indian recyclers and black mass buyers price against, and the gap between LFP and ternary material affects which battery scrap is worth collecting.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/QOMNH42RB6P3L236AK2S2O5ZQZ7J7ZONY3FLT6Q-smm-weekly-review-new-energy-hydrometallurgical-disassembly-recycling-this-week-market-shows-clear-divergence-influenced-by-salt-end"
     }
   ]
 }
