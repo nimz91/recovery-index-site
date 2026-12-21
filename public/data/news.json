@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-21",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "Iondrive begins front-end engineering for its first US magnet recycling module in Oklahoma",
+      "summary": "ProProcess Engineering has started front-end engineering design on Iondrive's initial IONSolv module in Oklahoma, work meant to produce cost estimates for a final investment decision. The first batch of end-of-life magnet feed is ready for leaching, with separated NdPr and dysprosium oxides targeted by the end of January; capacity, capital cost and funding have not been disclosed.",
+      "why": "Another Western magnet recycler moving toward production adds competition for end-of-life magnet scrap that Indian recyclers and the new Hyderabad magnet makers may also want to tap.",
+      "source": "Kalkine Media",
+      "url": "https://kalkinemedia.com/au/stocks/rare-earth-minerals/iondrive-asxion-starts-engineering-on-its-us-rare-earth-recycling-module"
+    },
+    {
+      "date": "2026-12-20",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "Hydrovolt signs a Danish collection deal to feed its Norwegian battery recycling plant",
+      "summary": "Emballage Indberetning will collect used industrial and EV batteries across Denmark and send them to Hydrovolt's Fredrikstad plant, which the company rates at 12,000 tonnes of battery packs a year, roughly 25,000-30,000 EV batteries. Hydrovolt cites a 99% total recovery rate and material recovery above 85%; volumes and terms were not disclosed.",
+      "why": "European recyclers are locking up cross-border collection networks after the EU's black mass export curbs, a model for how Indian recyclers can secure feedstock under battery EPR.",
+      "source": "NordiskBil",
+      "url": "https://www.nordiskbil.com/hydrovolt-danish-battery-recycling-route-norway/"
+    },
     {
       "date": "2026-12-18",
       "region": "World",
@@ -380,26 +400,6 @@
       "why": "India is not an OECD member, so Indian recyclers looking to European black mass to feed plants after India's own export ban are likely to find that supply harder to get.",
       "source": "Financial Times via Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/HNW5UFHRQFI6SLKJ5ZLM7QRKNVLKWOZNO56QJLA-eu-weighs-stricter-controls-on-exports-of-waste-batteries"
-    },
-    {
-      "date": "2026-11-24",
-      "region": "India",
-      "topic": "Deals",
-      "title": "Adani's Kutch Copper signs a three-year deal to buy recycled copper anode from Attero",
-      "summary": "Attero will supply 2,000 tonnes of copper anode a month, recovered from discarded electronics and batteries, to Adani's Kutch Copper smelter in Mundra under a deal sources value at about $1 billion. Reuters reported the agreement was signed around three months ago and could trim the smelter's import dependence by around 5%.",
-      "why": "A large, long-term offtake from a major smelter gives Indian e-waste and battery recyclers a domestic outlet for recovered copper and a benchmark for what recycled metal contracts can look like.",
-      "source": "Business Today, via Reuters",
-      "url": "https://www.businesstoday.in/latest/corporate/story/adanis-1-billion-copper-deal-with-attero-can-recycled-metal-reduce-indias-import-dependence-569246-2026-11-24"
-    },
-    {
-      "date": "2026-11-27",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "Cyclic Materials picks Schkopau, Germany, for its first European magnet recycling plant",
-      "summary": "The North American rare earth recycler has secured a site near Leipzig for a plant with capacity similar to its Arizona facility, which can process up to 25,000 tonnes of scrap a year; launch is planned for 2028. It is the first of five scrap plants planned in the region to feed one central rare earth oxide separation hub.",
-      "why": "Europe building scrap-to-oxide capacity outside China raises competition for end-of-life motors and hard drives, the same feedstock Indian magnet recyclers will need under the new magnet scheme.",
-      "source": "Reuters via Mining.com.au",
-      "url": "https://mining.com.au/rare-earth-recycler-cyclic-materials-to-expand-into-europe-and-asia"
     }
   ]
 }
