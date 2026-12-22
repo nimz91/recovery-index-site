@@ -2,6 +2,26 @@
   "updated": "2026-12-22",
   "items": [
     {
+      "date": "2026-12-21",
+      "region": "World",
+      "topic": "Black mass",
+      "title": "US widens its black mass export curbs to cover whole end-of-life lithium-ion batteries",
+      "summary": "A BIS correction released on 18 December extends the black mass export rules to spent lithium-ion packs, modules and cells shipped for recycling or material recovery, adding 15 export classification codes while leaving second-life batteries out. Sellers must already allocate 100% of monthly sales of covered material to US buyers; the change takes effect 14 days after Federal Register publication, set for 22 December, and runs to 27 August 2027.",
+      "why": "Closing the whole-battery route tightens US feedstock further, which can push more scrap and black mass demand towards Asian markets where Indian recyclers compete.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/YYVCWOZ7TYBMG6DOLYOHZ3MKXD4ZVEDKX2UNJFA-us-to-extend-black-mass-export-restrictions-to-whole-end-of-life-lithium-ion-batteries"
+    },
+    {
+      "date": "2026-12-21",
+      "region": "World",
+      "topic": "Solar waste",
+      "title": "Tianjin's Ziya zone plans a solar panel recycling chain, led by a 10,000-tonne Datang project",
+      "summary": "Tianjin's Ziya Economic and Technological Development Area is building an integrated chain for retired PV equipment over 2026-30, with Datang Environment Industry Group's project set to process 10,000 tonnes of old modules a year and recover about 7,000 tonnes of glass. The zone expects its waste glass supply to reach 15,000 tonnes a year.",
+      "why": "China's move to industrial-scale panel recycling sets a benchmark for the solar waste India will face as its early installations retire.",
+      "source": "China Daily via Now.Solar",
+      "url": "https://now.solar/2026/12/21/old-solar-panels-get-new-life-in-tianjins-ziya-area-china-daily-global-edition"
+    },
+    {
       "date": "2026-12-22",
       "region": "World",
       "topic": "Policy",
@@ -380,26 +400,6 @@
       "why": "Cheap, fast grading of used packs decides how much goes to second life versus shredding, which affects black mass supply and margins for Indian battery recyclers.",
       "source": "electrive",
       "url": "https://www.electrive.com/2026/12/01/unsw-develops-three-minute-test-for-retired-ev-batteries/"
-    },
-    {
-      "date": "2026-12-01",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "China's terbium prices slide further as rare earth market stays weak",
-      "summary": "On 1 December terbium oxide fell by 100,000 yuan a tonne and terbium metal by 50,000 yuan, while Pr-Nd oxide eased by 500 yuan a tonne and dysprosium was flat, according to SMM. Gadolinium oxide rose 1,000 yuan a tonne, and SMM said downstream buying stayed limited, with deals concentrated at lower prices.",
-      "why": "Heavy rare earth prices set the value of magnet scrap, so the pullback matters for Indian magnet recyclers and for the economics of new magnet plants.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/B7SLRGJXBGTYXBGWDDRYFFTTFPTQ4SMYZGMVUNA-rare-earth-prices-remain-weak-terbium-series-declines-widen-further-pr-nd-edges-down-smm-rare-earth-daily-review"
-    },
-    {
-      "date": "2026-11-30",
-      "region": "World",
-      "topic": "Battery recycling",
-      "title": "Queensland funds EcoBatt's A$60 million Brisbane battery recycling plant and a solar panel recycling expansion",
-      "summary": "EcoBatt has won a A$10 million Queensland government grant for an all-chemistry battery recycling plant at Hemmant in Brisbane, expected to divert more than 44,500 tonnes of battery waste a year, with a lithium battery shredding line of over 30,000 tonnes a year due to be commissioned in the fourth quarter of 2027. Pan Pacific Recycling has secured A$1.4 million to double solar panel recycling at its Crestmead plant, adding about 2,134 tonnes a year of diversion.",
-      "why": "Another state-funded shredding and black mass line in Australia adds non-Chinese processing capacity, a useful benchmark for how Indian recyclers and policymakers size battery and solar-panel recycling plants.",
-      "source": "pv magazine Australia (via Now.Solar)",
-      "url": "https://now.solar/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity-pv-magazine-australia/"
     }
   ]
 }
