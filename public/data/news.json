@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "date": "2026-12-22",
+      "region": "World",
+      "topic": "Policy",
+      "title": "Australia's National EPA moves to keep waste lithium-ion batteries in the country for recycling, says Livium",
+      "summary": "ASX-listed recycler Livium says guidance released by Australia's National Environmental Protection Agency on 14 December means export permits for whole waste lithium-ion batteries will be refused where Australian facilities can process them into black mass, copper, aluminium and plastics. Livium, whose Envirostream unit is scaling its Derrimut hub from about 2,400 tpa to an estimated 10,660 tpa, expects more feedstock to stay onshore.",
+      "why": "Australia now joins India and the EU in holding battery waste at home, which narrows the export outlets for spent cells and black mass and strengthens the case for Indian recyclers to build domestic refining capacity.",
+      "source": "Kalkine Media (Livium ASX announcement)",
+      "url": "https://kalkinemedia.com/au/news/announcements/livium-ltd-announces-national-epa-directive-mandating-domestic-recycling-of-waste-lithium-ion-batteries"
+    },
     {
       "date": "2026-12-21",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Another state-funded shredding and black mass line in Australia adds non-Chinese processing capacity, a useful benchmark for how Indian recyclers and policymakers size battery and solar-panel recycling plants.",
       "source": "pv magazine Australia (via Now.Solar)",
       "url": "https://now.solar/2026/11/30/queensland-boosts-solar-panel-and-battery-recycling-capacity-pv-magazine-australia/"
-    },
-    {
-      "date": "2026-11-29",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "EU to treat black mass as hazardous waste from 9 December, limiting exports outside the OECD",
-      "summary": "Citing the Financial Times, SMM reports that the EU is weighing stricter controls on exports of spent batteries. From 9 December, Brussels will classify black mass, the shredded battery material that carries metals such as cobalt and lithium, as hazardous waste, which restricts its export to non-OECD countries.",
-      "why": "India is not an OECD member, so Indian recyclers looking to European black mass to feed plants after India's own export ban are likely to find that supply harder to get.",
-      "source": "Financial Times via Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/HNW5UFHRQFI6SLKJ5ZLM7QRKNVLKWOZNO56QJLA-eu-weighs-stricter-controls-on-exports-of-waste-batteries"
     }
   ]
 }
