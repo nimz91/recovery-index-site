@@ -2,6 +2,16 @@
   "updated": "2026-12-23",
   "items": [
     {
+      "date": "2026-12-22",
+      "region": "World",
+      "topic": "Solar waste",
+      "title": "Australia relaunches its A$24.7 million solar panel recycling pilot after the first attempt stalled",
+      "summary": "The Australian government will reboot its National Solar Recycling Pilot as a A$24.7 million competitive grants program opening in early 2027, aiming to recycle almost 250,000 panels from as many as 100 collection sites. The first attempt stalled over a procurement complaint, and only about 17% of solar panels in the country are currently recycled.",
+      "why": "A state-funded collection and recycling pilot in a major rooftop-solar market is a useful test case for Indian solar recyclers and regulators working out who pays to recover aluminium, copper and silver from end-of-life panels.",
+      "source": "RenewEconomy",
+      "url": "https://reneweconomy.com.au/solar-panel-recycling-efforts-to-be-rebooted-in-pilot-plan-after-missteps-in-first-attempt/"
+    },
+    {
       "date": "2026-12-21",
       "region": "India",
       "topic": "Battery recycling",
@@ -390,16 +400,6 @@
       "why": "Magnet-scrap payables in China set the benchmark Indian e-waste recyclers and magnet-recovery start-ups use to judge whether collecting motors and hard drives is worth it.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/CCEJ44IHBVMF7UUPF2VLSG3BPHNTAYVY7UYD2LY-scrap-pr-nd-stabilizes-before-rising-moves-sideways-with-thin-trading-smm-recycled-rare-earth-weekly-review"
-    },
-    {
-      "date": "2026-12-03",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "St George Mining signs a five-year, floor-priced offtake for Araxá rare earth carbonate with US-based Phoenix Tailings",
-      "summary": "From 1 January 2029, St George will sell at least 1,625 tonnes a year of TREO in mixed rare earth carbonate from its Araxá project in Brazil to Phoenix Tailings, with an option to raise this to 3,250 tonnes, on market-linked pricing with an undisclosed floor. SMM put Pr-Nd oxide at 738,500 yuan a tonne on 2 December, up from 596,500 yuan a year earlier.",
-      "why": "Price floors are becoming the norm in non-China rare earth supply deals, a reference point for Indian magnet and recycling projects trying to secure bankable feedstock and offtake terms.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/Z77B7RYBVB5ZP2KZIIWB7AMCM3OL2F4LYV4PU3Q-st-george-signs-us-offtake-for-arax%C3%A1-rare-earths-with-price-floor"
     }
   ]
 }
