@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "date": "2026-12-22",
+      "region": "India",
+      "topic": "E-waste",
+      "title": "Mercedes-Benz India and Pune Municipal Corporation sign MoU to take E-Revive e-waste drive city-wide",
+      "summary": "Mercedes-Benz India's CSR programme E-Revive Pune, launched in March 2026, will expand under a deal with the Pune Municipal Corporation to reach about 405 schools and colleges, 115 housing communities, 45 markets and 30 offices. It aims to send about 90 tonnes of e-waste to authorised recyclers by March 2027, using two dedicated EVs plus a helpline and WhatsApp channel.",
+      "why": "Corporate–municipal collection drives like this are one way more household e-waste can be steered into the formal, EPR-registered recycling channel.",
+      "source": "Autocar Professional",
+      "url": "https://www.autocarpro.in/news/mercedes-benz-india-pmc-sign-mou-to-scale-e-revive-pune-136740"
+    },
+    {
+      "date": "2026-12-23",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "Kazakhstan's first lithium-ion battery recycling plant installs equipment ahead of a spring 2027 start",
+      "summary": "NULOOP Kazakhstan's plant in the Kairat industrial zone of Almaty Region has finished its buildings and is installing equipment to recover lithium, nickel, cobalt, copper and aluminium, with start-up planned for spring 2027. At a 22 December meeting with the ecology minister, the company asked for limits on exports of spent batteries and black mass and for state support for recyclers.",
+      "why": "Another country weighing black mass export limits narrows the pool of overseas feedstock and buyers that Indian recyclers compete in.",
+      "source": "IGTIC (Kazakhstan)",
+      "url": "https://igtipc.org/en/2026/12/23/11864/"
+    },
     {
       "date": "2026-12-22",
       "region": "World",
@@ -380,26 +400,6 @@
       "why": "Public money in Europe is going into turning black mass into battery-grade material, the same refining step Indian recyclers need to master to meet recovery targets and win cell-maker customers.",
       "source": "SMM (Shanghai Metals Market)",
       "url": "https://news.metal.com/newscontent/AJVSCUVLIFHI4QVHL4HO5V32I2BU7DBKFJRLFEA-eu-opens-%E2%82%AC188-million-funding-call-for-battery-recycling-process-improvements"
-    },
-    {
-      "date": "2026-12-02",
-      "region": "India",
-      "topic": "Battery recycling",
-      "title": "Nupur Recyclers plans a ₹70 crore, 6,000-tonne LFP battery recycling plant at Sampla, Haryana",
-      "summary": "Nupur Recyclers says it will build a 6,000 MTPA hydrometallurgical plant for end-of-life lithium iron phosphate batteries on about 5 acres at Sampla, funded fully from internal accruals at an estimated ₹70 crore. It aims to start operations in Q4 FY27 and recover lithium carbonate, iron phosphate, graphite, copper and aluminium.",
-      "why": "It adds dedicated LFP capacity in north India just as LFP packs from e-buses, three-wheelers and storage start reaching end of life, giving producers another EPR outlet for a chemistry many recyclers find hard to make pay.",
-      "source": "Autocar Professional",
-      "url": "https://www.autocarpro.in/news/nupur-recyclers-plans-rs-70-crore-lfp-battery-recycling-plant-in-haryana-136321"
-    },
-    {
-      "date": "2026-12-03",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "China's magnet-scrap Pr-Nd edges up to 735-740 yuan/kg in thin trading",
-      "summary": "SMM's weekly review says Pr-Nd recovered from NdFeB scrap closed at 735-740 yuan/kg on 3 December after rising mid-week with Pr-Nd oxide, while scrap-derived dysprosium held at 1,240-1,260 yuan/kg and terbium at 5,600-5,800 yuan/kg. SMM expects prices to move sideways in the near term.",
-      "why": "Magnet-scrap payables in China set the benchmark Indian e-waste recyclers and magnet-recovery start-ups use to judge whether collecting motors and hard drives is worth it.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/CCEJ44IHBVMF7UUPF2VLSG3BPHNTAYVY7UYD2LY-scrap-pr-nd-stabilizes-before-rising-moves-sideways-with-thin-trading-smm-recycled-rare-earth-weekly-review"
     }
   ]
 }
