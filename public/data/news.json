@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-25",
+      "region": "India",
+      "topic": "Battery recycling",
+      "title": "Authorised battery recyclers' registered capacity stood at 19.43 lakh tonnes in 2025-26, Rajya Sabha told",
+      "summary": "In a written Rajya Sabha reply on 24 December, environment MoS Kirti Vardhan Singh put the combined capacity of authorised battery recyclers at about 25.29 lakh tonnes across 217 recyclers in 2024-25 and about 19.43 lakh tonnes across 166 recyclers in 2025-26. Of the 2025-26 figure, 16,50,643 tonnes was for lead batteries and only about 1.04 lakh tonnes for lithium batteries, and the ministry said annual battery waste generation is not tracked centrally on the EPR portal.",
+      "why": "With lithium-only capacity a small slice of the total and no official count of battery waste, lithium-ion recyclers and investors still lack the supply data needed to size plants and price EPR obligations.",
+      "source": "Indian Masterminds",
+      "url": "https://indianmasterminds.com/news/india-battery-recycling-capacity-waste-management-261269/"
+    },
     {
       "date": "2026-12-23",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Chinese payables are the main price reference for black mass, so the firmer trend for LCO and ternary material supports what Indian recyclers can expect for phone and laptop battery scrap.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/PF55I5Z7YTSD3PSGR2ANK653AYKD725YZLSZXNQ-smm-weekly-review-new-energy-hydrometallurgical-disassembly-recycling-this-week-salt-prices-drive-up-prices-market-transactions-mainly-based-on-rigid-demand"
-    },
-    {
-      "date": "2026-12-04",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "Energy Fuels makes pilot-scale high-purity gadolinium oxide and plans a US$104 million heavy rare earth expansion",
-      "summary": "Energy Fuels says its White Mesa Mill produced 25 kg of 99.9%-pure gadolinium oxide at pilot scale from monazite, and that a major Japanese magnet maker has qualified its high-purity terbium oxide. Its US$104 million heavy rare earth expansion, designed for about 20 tonnes a year of terbium, 120 tonnes of dysprosium and 140 tonnes of gadolinium, is targeted for commissioning in the first quarter of 2028.",
-      "why": "Dysprosium and terbium are the tightest inputs for permanent magnets, so new supply outside China bears on costs for India's planned magnet plants and on the value of heavy rare earths recovered from scrap.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/6HMJEB7LBCIHLT3ZZLZEF6R36THYDZINTNRAIVI-energy-fuels-produces-high-purity-gadolinium-terbium-for-magnets-expands-heavy-ree-output-by-2028"
     }
   ]
 }
