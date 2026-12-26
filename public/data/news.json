@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "date": "2026-12-25",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "US and China extend their trade truce to 10 July 2027, keeping Beijing's October 2025 rare earth curbs on hold",
+      "summary": "US officials announced a six-month extension of the Busan truce on 23 December, 18 days before it was due to lapse, and China's Commerce Ministry confirmed it. China keeps its 9 October 2025 rare earth export controls suspended and goes on issuing general licences for rare earths, gallium, germanium, antimony and graphite to US users, while the US keeps its 50% affiliates rule on hold.",
+      "why": "It eases the near-term risk of fresh Chinese rare earth curbs, which drive the magnet and rare earth prices that India's new magnet plants and recyclers are exposed to.",
+      "source": "Asia Times",
+      "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban"
+    },
     {
       "date": "2026-12-25",
       "region": "India",
@@ -390,16 +400,6 @@
       "why": "It gives Indian recyclers and EPR planners a global baseline on how much battery feedstock leaks out of formal channels as volumes keep rising.",
       "source": "UNITAR",
       "url": "https://unitar.org/about/news-stories/press/unitar-documents-huge-surge-waste-batteries-evs-renewables-digital-technologies-boom"
-    },
-    {
-      "date": "2026-12-03",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "China's LCO black mass payables keep climbing as LFP black mass prices turn up again",
-      "summary": "With lithium carbonate trading around 88,000 yuan a tonne on 3 December, SMM says LFP black mass prices resumed their rise this week, although actual deal prices moved up more slowly. Cobalt and lithium payables for LCO black mass kept rising quickly, and the ternary payable benchmark edged up slightly.",
-      "why": "Chinese payables are the main price reference for black mass, so the firmer trend for LCO and ternary material supports what Indian recyclers can expect for phone and laptop battery scrap.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/PF55I5Z7YTSD3PSGR2ANK653AYKD725YZLSZXNQ-smm-weekly-review-new-energy-hydrometallurgical-disassembly-recycling-this-week-salt-prices-drive-up-prices-market-transactions-mainly-based-on-rigid-demand"
     }
   ]
 }
