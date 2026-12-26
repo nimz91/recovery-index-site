@@ -3,6 +3,16 @@
   "items": [
     {
       "date": "2026-12-25",
+      "region": "India",
+      "topic": "Rare earths",
+      "title": "Lohum gets ₹250 crore of RDI scheme support for a 1,600-tonne rare earth magnet plant in Meerut",
+      "summary": "The Technology Development Board's second RDI cohort commits ₹1,214.33 crore across 23 projects with a combined cost of ₹5,699.68 crore. Lohum Magnets and Energy Solutions is one of the two largest awards at ₹250 crore, for a ₹566 crore plant at Meerut rated at 1,600 tonnes of rare earth magnets a year.",
+      "why": "A battery recycler moving into magnet making adds a potential domestic buyer for recovered rare earths, which matters to Indian e-waste and magnet-scrap recyclers.",
+      "source": "Business Upturn",
+      "url": "https://businessupturn.com/technology/india-commits-rs-1-214-crore-to-23-deep-tech-projects-led-by-sarvams-parent-and-a-meerut-magnet-plant/"
+    },
+    {
+      "date": "2026-12-25",
       "region": "World",
       "topic": "Rare earths",
       "title": "US and China extend their trade truce to 10 July 2027, keeping Beijing's October 2025 rare earth curbs on hold",
@@ -390,16 +400,6 @@
       "why": "India's own solar fleet faces the same retirement curve, and these per-panel yields give Indian recyclers a rough benchmark for module recovery economics.",
       "source": "Xinhua",
       "url": "https://english.news.cn/20261205/7ccefef2871e47bd867384e1cb98b0e8/c.html"
-    },
-    {
-      "date": "2026-12-03",
-      "region": "World",
-      "topic": "Battery recycling",
-      "title": "UN's first Global Batteries Monitor finds 43% of 2024's spent batteries went untracked",
-      "summary": "UNITAR's new monitor, covering 193 countries, estimates 15.6 million tonnes of batteries were discarded in 2024, of which 6.7 million tonnes were not documented as going to compliant treatment. It values the materials in that waste at about US$32 billion, including roughly US$19 billion of critical raw materials, and finds only 72 countries have dedicated waste-battery laws.",
-      "why": "It gives Indian recyclers and EPR planners a global baseline on how much battery feedstock leaks out of formal channels as volumes keep rising.",
-      "source": "UNITAR",
-      "url": "https://unitar.org/about/news-stories/press/unitar-documents-huge-surge-waste-batteries-evs-renewables-digital-technologies-boom"
     }
   ]
 }
