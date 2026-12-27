@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-24",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "China's Pr-Nd from NdFeB magnet scrap edges up and holds at 730-735 yuan/kg in a wait-and-see market",
+      "summary": "Shanghai Metals Market's weekly recycled rare earth review says Pr-Nd recovered from NdFeB scrap closed the week at 730-735 yuan/kg, with recycled dysprosium at 1,240-1,260 yuan/kg and recycled terbium at 5,600-5,800 yuan/kg. Pr-Nd oxide eased back to 734,000-736,000 yuan a tonne after a rapid rise, and SMM expects scrap Pr-Nd to stay stable in the short term.",
+      "why": "Scrap payables in China set the benchmark Indian magnet and e-waste recyclers are measured against as the country builds its own rare earth recycling capacity.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/3VARCOTV2MDOITVH6IXTQQITMV6OQGRSVRCBBXI-scrap-pr-nd-holds-steady-after-slight-rise-market-in-wait-and-see-stalemate-smm-recycled-rare-earth-weekly-review"
+    },
     {
       "date": "2026-12-25",
       "region": "India",
@@ -390,16 +400,6 @@
       "why": "It shows provinces with large solar fleets building small module-recycling capacity ahead of the retirement wave, a template Indian solar states and recyclers can watch.",
       "source": "Theinvestor via Now.Solar",
       "url": "https://now.solar/2026/12/05/solar-panel-recycling-plant-to-take-shape-in-central-vietnam-theinvestor/"
-    },
-    {
-      "date": "2026-12-05",
-      "region": "World",
-      "topic": "Solar waste",
-      "title": "China's solar recyclers gear up as panel waste heads for about 20 million tonnes by 2040",
-      "summary": "A Gansu recycler says a 38-kg panel yields about 2.5 kg of aluminium, over 20 kg of glass, 1.5 kg of silicon, more than 200 g of copper and around 5 g of silver. China's PV industry association expects waste to peak after 2030 at about 1.4 million tonnes, with cumulative waste reaching roughly 20 million tonnes by 2040.",
-      "why": "India's own solar fleet faces the same retirement curve, and these per-panel yields give Indian recyclers a rough benchmark for module recovery economics.",
-      "source": "Xinhua",
-      "url": "https://english.news.cn/20261205/7ccefef2871e47bd867384e1cb98b0e8/c.html"
     }
   ]
 }
