@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "date": "2026-12-26",
+      "region": "World",
+      "topic": "Solar waste",
+      "title": "Korea's Wongwang S&T plans a 10,000-tonne solar panel recycling plant in Naju to recover silver and copper",
+      "summary": "Wongwang S&T says its Incheon centre, with about 4,500 tonnes a year of capacity, recycles more than 95% of each discarded panel, with silver bringing in roughly 40-50% of its solar recycling revenue. A new Naju facility is due for completion in September 2027 and is meant to reach 10,000 tonnes a year by the end of 2028.",
+      "why": "It shows silver recovery paying for panel recycling under Korea's solar EPR, a model Indian recyclers can weigh as India's own solar waste volumes start to climb.",
+      "source": "MoneyToday",
+      "url": "https://www.mt.co.kr/en/industry/2026/12/26/2026122317003988630"
+    },
     {
       "date": "2026-12-24",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Adds Asian pre-treatment capacity built on pyrolysis, the same step Indian recyclers are scaling now that black mass can no longer be exported from India.",
       "source": "The Elec",
       "url": "https://www.thelec.net/news/articleView.html?idxno=16236"
-    },
-    {
-      "date": "2026-12-05",
-      "region": "World",
-      "topic": "Solar waste",
-      "title": "Vietnam's Gia Lai province approves a 1,000-tonne-a-year solar panel recycling plant",
-      "summary": "Gia Lai has approved a VND30 billion ($1.15 million) project by NEX Trading and Services to recycle 1,000 tons of PV panels a year on a 0.9-hectare site in Quy Nhon Tay ward, recovering glass, aluminum, copper and silicon. Construction is due to begin in March 2027, with commercial operation targeted for March 2028.",
-      "why": "It shows provinces with large solar fleets building small module-recycling capacity ahead of the retirement wave, a template Indian solar states and recyclers can watch.",
-      "source": "Theinvestor via Now.Solar",
-      "url": "https://now.solar/2026/12/05/solar-panel-recycling-plant-to-take-shape-in-central-vietnam-theinvestor/"
     }
   ]
 }
