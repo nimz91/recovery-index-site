@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-28",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "Tusaar leases a 32,000 sq ft site in Louisville, Colorado, to scale rare earth recovery from industrial waste",
+      "summary": "Tusaar Corp. has signed a 10-year lease on a 32,000-square-foot facility in Louisville's Colorado Technology Center, moving from a 6,000-square-foot Broomfield site where its pilot plant separates rare earths from spent magnet waste. The company is in early planning for a larger commercial-scale plant in 2028 and has won about $5.9 million in Defense Logistics Agency SBIR awards for scaling up rare earth separation from mining wastes.",
+      "why": "It shows US defence money backing small waste-to-rare-earth processors, the same urban-mining route India's critical mineral recycling scheme is trying to grow at home.",
+      "source": "The Gazette (Denver Gazette)",
+      "url": "https://gazette.com/2026/12/28/tusaar-leases-louisville-site-for-rare-earth-recovery-expansion"
+    },
     {
       "date": "2026-12-26",
       "region": "World",
@@ -390,16 +400,6 @@
       "why": "Firmer Pr-Nd prices lift the value of magnet scrap and recovered rare earths, improving the economics for Indian recyclers planning magnet and e-waste rare earth recovery.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/DRGRQ2TVQUC3HPYW3BMB36RH7RDOY7EIJK5L2SY-pr-nd-oxide-rises-nearly-6-in-over-a-month-robotics-and-minor-metal-trends-resonate-rare-earth-permanent-magnet-concept-gains-smm-flash"
-    },
-    {
-      "date": "2026-12-08",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "Korea's DRT ships its first mass-produced black mass from a 12,000-tonne Saemangeum plant",
-      "summary": "South Korean battery recycler DRT said on 7 December it had shipped its first mass-produced black mass from its plant in the Saemangeum Industrial Complex in Gunsan, whose first commercial line takes 12,000 tonnes of spent batteries a year. The company says its multistage pyrolysis cuts energy use and CO2 emissions by about 50% against a conventional rotary kiln, and it expects 7 billion to 7.5 billion won a year in toll-processing revenue.",
-      "why": "Adds Asian pre-treatment capacity built on pyrolysis, the same step Indian recyclers are scaling now that black mass can no longer be exported from India.",
-      "source": "The Elec",
-      "url": "https://www.thelec.net/news/articleView.html?idxno=16236"
     }
   ]
 }
