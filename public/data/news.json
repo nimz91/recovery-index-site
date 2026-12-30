@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "China's Dcenti wins environmental approval for a Jiangmen battery recycling plant that will make 5,000 tonnes of lithium carbonate a year",
+      "summary": "Guangdong Dcenti New Material Technology received its environmental impact assessment approval from Jiangmen's ecology bureau on 29 December for a lithium-ion battery recycling project in Xinhui District. The plant is designed to turn out 5,000 tonnes of battery-grade lithium carbonate, 3,000 tonnes of ternary battery powder and 8,000 tonnes of reassembled battery products a year, using shredding, roasting, leaching and solvent extraction.",
+      "why": "Another integrated Chinese plant that goes all the way to battery-grade lithium carbonate shows the refining step Indian recyclers still need to build at home now that black mass exports are restricted.",
+      "source": "SMM (Shanghai Metals Market)",
+      "url": "https://news.metal.com/newscontent/EZCZVSESKDSTHXZNOLDB74TIV4R4DVVACFPYOOY-dcenti-secures-environmental-approval-for-jiangmen-battery-recycling-project"
+    },
+    {
+      "date": "2026-12-29",
+      "region": "World",
+      "topic": "Black mass",
+      "title": "UK recycler Recyclus urges Britain to stockpile black mass instead of exporting it",
+      "summary": "A Recyclus Group executive told the Financial Times that the UK should build reserves of black mass so domestic recyclers can source critical minerals, as Britain exports up to 10,000 tons of it a year by industry estimates. The call ties to the UK's Vision 2035 goal of meeting 20% of its annual critical mineral demand through recycling by 2035.",
+      "why": "Pressure to keep black mass at home is spreading from the EU, US and India to the UK, which narrows the export outlets for battery scrap and strengthens the case for domestic refining capacity.",
+      "source": "OilPrice.com (citing Financial Times)",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html"
+    },
     {
       "date": "2026-12-28",
       "region": "India",
@@ -380,26 +400,6 @@
       "why": "Western governments are putting cheap debt behind magnet-to-magnet recycling, the same segment India hopes to build out under its rare earth magnet and critical mineral recycling schemes.",
       "source": "Business News Today",
       "url": "https://business-news-today.com/mkango-secures-updated-144m-exim-letter-for-texas-rare-earth-magnet-project/"
-    },
-    {
-      "date": "2026-12-08",
-      "region": "India",
-      "topic": "Rare earths",
-      "title": "India's first rare earth magnet plant, Midwest Energy's ₹250 crore Bolarum unit, to start production on 14 December",
-      "summary": "Mines minister G Kishan Reddy said the Hyderabad-area plant, built for about ₹250 crore with NFTDC technology and IREL oxides, will begin making NdFeB magnets on 14 December, with 500 tonnes a year of first-phase capacity and commercial sales targeted from January 2027. Midwest holds a letter of intent for 1,200 tonnes a year under the ₹7,280 crore magnet scheme, which aims for 6,000 tonnes of domestic capacity.",
-      "why": "Domestic magnet output creates a local buyer for recycled NdFeB scrap and rare earth oxides, giving Indian e-waste and motor recyclers a reason to start recovering magnets.",
-      "source": "The Hans India (IANS)",
-      "url": "https://www.thehansindia.com/business/india-to-launch-1st-rare-earth-permanent-magnet-plant-on-dec-14-g-kishan-reddy-1149542"
-    },
-    {
-      "date": "2026-12-07",
-      "region": "World",
-      "topic": "Solar waste",
-      "title": "Five Japanese firms, including AGC and Kansai Electric, agree to turn old solar panels back into building glass",
-      "summary": "AGC, Kansai Electric, TRE Holdings, Tokuyama and Mitsui Fudosan signed a pact for what they call Japan's first panel-to-sheet-glass recycling demonstration, targeted within fiscal 2027, with recovered glass going into Mitsui Fudosan buildings. Japan's panel waste could reach about 500,000 tonnes a year, against sheet glass output of about 860,000 tonnes, and AGC estimates each tonne of cullet cuts 0.5-0.7 tonnes of CO2.",
-      "why": "Glass is most of a panel's weight, so a closed-loop glass buyer is the template Indian solar recyclers will need as the country's early installations reach end of life.",
-      "source": "Mitsui Fudosan (press release)",
-      "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_02/"
     }
   ]
 }
