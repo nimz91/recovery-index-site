@@ -2,6 +2,36 @@
   "updated": "2026-12-30",
   "items": [
     {
+      "date": "2026-12-29",
+      "region": "India",
+      "topic": "Rare earths",
+      "title": "Heavy Industries Ministry issues letters of intent to five firms for 5,400 tonnes a year of rare earth magnet capacity",
+      "summary": "The five beneficiaries under the ₹7,280 crore scheme for sintered rare earth permanent magnets will together add 5,400 MT a year and get a two-year gestation period, the minister of state for heavy industries told the Lok Sabha. The outlay is split into ₹750 crore of capital subsidy, ₹6,450 crore of sales-linked incentives and ₹80 crore for administration.",
+      "why": "New domestic magnet plants could become buyers of recycled Nd-Pr and a future source of magnet scrap for Indian rare earth recyclers.",
+      "source": "ANI via Free Press Journal",
+      "url": "https://www.freepressjournal.in/business/india-eyes-reduced-rare-earth-magnet-import-dependence-with-5400-mt-annual-domestic-manufacturing-capacity-under-7280-crore-scheme"
+    },
+    {
+      "date": "2026-12-30",
+      "region": "World",
+      "topic": "Black mass",
+      "title": "Cobalt-rich black mass rebounds at year-end after DRC export suspension while LFP black mass slides",
+      "summary": "SMM says the DRC's suspension of all cobalt exports from 30 November pushed LCO black mass payables up about 26% and ternary black mass payables up about 10% during November. LFP black mass, quoted as a percentage of lithium, was cut by about 13% as lithium carbonate prices weakened.",
+      "why": "Cobalt-driven swings in black mass value shape what Indian recyclers can pay for NMC and LCO battery scrap, while LFP feed stays low-value.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/C3M4ZASFAS32OYY6BZZHV42ZZXOOSDGAAEQZXMQ-smm-analysis-ternary-and-lco-black-mass-rebound-rapidly-at-year-end-amid-cobalt-lithium-resonance-while-lfp-black-mass-fluctuates-downward-with-lithium-chemicals"
+    },
+    {
+      "date": "2026-12-30",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "Shandong Investment puts about RMB 30 million into a rare earth scrap recycling chain for small magnet makers",
+      "summary": "Through its Huijin Supply Chain unit, Shandong Investment has invested about RMB 30 million in a chain that collects, tests, warehouses and sells NdFeB scrap from small magnet processors in Rongcheng and Laiyang. Third-party testing and professional warehousing are meant to ease the financing and sales problems these small processors face.",
+      "why": "It shows China organising even small-volume magnet scrap into formal supply chains, a model India's nascent magnet recycling sector may need to match.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/DK2MYEJJYWNRFHOBONUOGPD7K4G7R4LGFH5AOCQ-shandong-investment-builds-rmb30m-rare-earth-scrap-recycling-chain"
+    },
+    {
       "date": "2026-12-30",
       "region": "World",
       "topic": "Battery recycling",
@@ -370,36 +400,6 @@
       "why": "Another magnet recycler moving from pilot to commercial scale shows the template Indian e-waste and motor-scrap recyclers can follow as India builds its own rare earth magnet supply chain.",
       "source": "Shanghai Metals Market (SMM)",
       "url": "https://news.metal.com/newscontent/YQUAF6EA4GZYGOHBBTEIXV7LIU6BQGRLB7WEW3Q-ionic-rare-earths-raises-84m-for-magnet-recycling-and-global-expansion-plans"
-    },
-    {
-      "date": "2026-12-10",
-      "region": "World",
-      "topic": "Battery recycling",
-      "title": "Armenia's Mel Metal opens its first lithium-ion battery recycling line, designed for 28,000-30,000 tonnes a year",
-      "summary": "Mel Metal has launched a lithium-ion battery recycling line at its plant in Artashat province, spending the equivalent of about $7 million from its own funds and state-supported borrowing. The plant is designed to process 28,000-30,000 tonnes of batteries a year, including up to 20,000 tonnes from EVs and solar plants and 8,000-10,000 tonnes of dry cells, alongside upgraded lead processing.",
-      "why": "It shows a lead-battery recycler adding a modest-cost lithium-ion line next to its existing smelting, a path many Indian lead-acid recyclers are weighing as lithium-ion scrap volumes grow.",
-      "source": "Batteries International",
-      "url": "https://batteriesinternational.com/news/armenia-launches-li-recycling-line-upgrades-lead-processing"
-    },
-    {
-      "date": "2026-12-09",
-      "region": "World",
-      "topic": "Battery recycling",
-      "title": "Israel opens the MILI battery recycling plant in the Negev, starting at about 3,500 tonnes a year",
-      "summary": "Vehicle importer Colmobil and recycler EMS Metals Refining have opened the MILI plant in the Neot Hovav industrial zone, built by Germany's URT, with initial capacity of about 3,500 tonnes a year and plans to reach up to 20,000 tonnes. About 100 million shekels (around €28 million) went into the project, with roughly 31 million shekels of state support.",
-      "why": "It shows how an importer-led model can build local recycling capacity fast once EV volumes arrive, a template Indian auto OEMs and dealers could follow as their EPR battery obligations grow.",
-      "source": "electrive",
-      "url": "https://electrive.com/2026/12/09/battery-recycling-plant-opens-in-israel"
-    },
-    {
-      "date": "2026-12-07",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "US EXIM raises its potential financing for HyProMag's Texas magnet recycling plant to US$144 million",
-      "summary": "HyProMag USA's updated, non-binding letter of interest from the US Export-Import Bank lifts potential support for its Northlake, Texas rare earth magnet facility from US$92 million to US$144 million, with repayment over up to ten years. Partner Mkango also completed a £7 million equity raise on 4 December to fund UK and German expansion.",
-      "why": "Western governments are putting cheap debt behind magnet-to-magnet recycling, the same segment India hopes to build out under its rare earth magnet and critical mineral recycling schemes.",
-      "source": "Business News Today",
-      "url": "https://business-news-today.com/mkango-secures-updated-144m-exim-letter-for-texas-rare-earth-magnet-project/"
     }
   ]
 }
