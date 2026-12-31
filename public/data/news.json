@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-30",
+      "region": "World",
+      "topic": "Black mass",
+      "title": "China's LFP black mass ends 2026 lower after a mid-year peak, as repair-grade cathode capacity grows",
+      "summary": "SMM's annual review says China's capacity for regenerating LFP cathode directly from spent sheets and black mass grew from about 150,000-160,000 tpy in 2025 to about 170,000-180,000 tpy in 2026. Average lithium-point prices for electrode and cell black mass fell roughly 35% in October-November from Q3 levels, after the electrode-to-cell spread widened to a yearly high of about 750-800 yuan per lithium point in Q3.",
+      "why": "Indian recyclers now barred from exporting black mass need domestic outlets, and China's direct-regeneration pricing shows how LFP feedstock can be valued off cathode demand rather than lithium prices alone.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/ASE32GTCPESZ5E6QYFI3QCWW5GCCAVVKHQPEC6Y-chinas-lfp-black-mass-swung-higher-then-lower-in-2026-as-repair-demand-influenced-electrode-pricing"
+    },
     {
       "date": "2026-12-29",
       "region": "India",
@@ -390,16 +400,6 @@
       "why": "Scrap Pr-Nd prices near their highs set the value of magnet scrap that Indian e-waste and motor recyclers can recover or export.",
       "source": "SMM (Shanghai Metals Market)",
       "url": "https://news.metal.com/newscontent/UDDXTHLXYUVOLAFNBRGMECAW2SPRDBK3TWRC3HQ-scrap-pr-nd-slightly-raised-stabilizing-at-highs-with-weak-transactions-smm-recycled-rare-earth-weekly-review"
-    },
-    {
-      "date": "2026-12-10",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "Ionic RareEarths raises about $8.4 million to push its Belfast magnet recycling plant",
-      "summary": "ASX-listed Ionic RareEarths has binding commitments for a placement of 31.1 million shares at $0.27 each, raising about $8.4 million. The money will advance its Belfast demonstration plant, which is meant to prove the technology for a planned 400-tonne-a-year commercial magnet recycling plant, alongside its Uganda and Brazil projects.",
-      "why": "Another magnet recycler moving from pilot to commercial scale shows the template Indian e-waste and motor-scrap recyclers can follow as India builds its own rare earth magnet supply chain.",
-      "source": "Shanghai Metals Market (SMM)",
-      "url": "https://news.metal.com/newscontent/YQUAF6EA4GZYGOHBBTEIXV7LIU6BQGRLB7WEW3Q-ionic-rare-earths-raises-84m-for-magnet-recycling-and-global-expansion-plans"
     }
   ]
 }
