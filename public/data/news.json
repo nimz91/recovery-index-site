@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "date": "2026-12-31",
+      "region": "India",
+      "topic": "Critical minerals",
+      "title": "India prepares guidelines for its INR 28.14 billion scheme to fund two lithium and two nickel processing plants",
+      "summary": "Mines Minister G Kishan Reddy told the Lok Sabha on 30 December that India imports about 95% of its critical minerals, as the ministry readies rules for the capex scheme the Cabinet approved on 4 November. It will cover 30% of investment in two lithium plants of at least 30,000 t/yr and two nickel plants of at least 50,000 t/yr, running to FY2030-31.",
+      "why": "Domestic lithium and nickel refining could give Indian battery recyclers local buyers for their intermediates, and the minister also flagged support for urban mining and recycling.",
+      "source": "SMM via PTI",
+      "url": "https://news.metal.com/newscontent/JC2HFNZSVOBMPGRGYEP7G63WAFZYIWAVMSOEKDY-india-readies-guidelines-for-31267m-critical-mineral-processing-incentive-scheme"
+    },
+    {
+      "date": "2026-12-31",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "China's scrap lead-acid battery volume fell 1.9% to 8.19 million tonnes in 2026, SMM estimates",
+      "summary": "SMM puts 2026 scrap battery generation at 8.19 million tonnes, down from the 2025 peak of 8.35 million, with secondary lead smelters running at about 27.56% of capacity in January-November. Average annual prices fell 2.21-5.07% across grades, and SMM expects generation to slip about 1.5% to 8.07 million tonnes in 2027.",
+      "why": "Overcapacity in China's secondary lead sector weighs on lead prices, which set what Indian lead-acid battery recyclers can pay for scrap.",
+      "source": "SMM",
+      "url": "https://news.metal.com/newscontent/HO4766RYY3VMR3IDCY27USJXPXTXF6AXD4PIWIY-2026-scrap-battery-prices-volume-down-19-no-widespread-shortage-compliance-costs-now-a-pricing-factor"
+    },
     {
       "date": "2026-12-30",
       "region": "World",
@@ -380,26 +400,6 @@
       "why": "It shows US magnet-to-oxide recycling moving past the lab with defence money behind it, a benchmark for Indian recyclers eyeing magnet scrap under the critical mineral recycling scheme.",
       "source": "Investing.com",
       "url": "https://investing.com/news/company-news/reecycle-produces-rare-earth-oxide-at-oklahoma-facility-93CH-5082251"
-    },
-    {
-      "date": "2026-12-09",
-      "region": "World",
-      "topic": "Black mass",
-      "title": "US NCM black mass payables drop to 71-75% as recyclers face feedstock shortages and trade barriers",
-      "summary": "Fastmarkets assessed US NCM black mass payables (exw USA) at 71-75% on 2 December, down from 98-103% on 26 August, while its CIF South Korea NCM payables slid from 103.13% in August to 79% in November. Speakers at its Shanghai recycling conference said production scrap, about 76% of recycling feed in 2026, should fall to about 30% by 2036 as end-of-life batteries take over.",
-      "why": "Falling payables abroad and a feed mix shifting to end-of-life packs signal where black mass prices and collection economics for Indian recyclers are heading.",
-      "source": "Fastmarkets",
-      "url": "https://www.fastmarkets.com/insights/feedstock-shortages-trade-barriers-weigh-on-global-battery-recycling-industry-wrf2026/"
-    },
-    {
-      "date": "2026-12-10",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "China's Pr-Nd from NdFeB magnet scrap edges up to 735-745 yuan/kg as trading stays thin",
-      "summary": "SMM's 10 December weekly review put Pr-Nd recovered from NdFeB scrap at 735-745 yuan/kg, inching up after oxide prices rose and then held steady. Deals stayed sparse as recyclers bought only for essential restocking and sellers held back, and SMM expects prices to consolidate in the near term.",
-      "why": "Scrap Pr-Nd prices near their highs set the value of magnet scrap that Indian e-waste and motor recyclers can recover or export.",
-      "source": "SMM (Shanghai Metals Market)",
-      "url": "https://news.metal.com/newscontent/UDDXTHLXYUVOLAFNBRGMECAW2SPRDBK3TWRC3HQ-scrap-pr-nd-slightly-raised-stabilizing-at-highs-with-weak-transactions-smm-recycled-rare-earth-weekly-review"
     }
   ]
 }
