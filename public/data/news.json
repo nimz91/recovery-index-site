@@ -2,6 +2,16 @@
   "updated": "2027-01-02",
   "items": [
     {
+      "date": "2026-12-30",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "SMM expects China's rare earth oxide prices to average lower in 2027 as PrNd supply grows about 8%",
+      "summary": "SMM puts China's 2026 average PrNd oxide price at 737,800 yuan per tonne and says recycled material's share of PrNd oxide output fell from 46% in the first quarter to 37% by June. For 2027 it forecasts roughly 8% growth in PrNd supply against slowing electric-vehicle output, putting the price centre below 2026 levels, while dysprosium oxide in Rotterdam bonded warehouses traded at about 12.8 times the FOB China price in late December.",
+      "why": "A softer Chinese price centre squeezes margins for magnet-scrap recyclers and for the new Indian magnet plants being set up under the ₹7,280 crore scheme, while the wide ex-China premium for heavy rare earths keeps recovered dysprosium and terbium valuable.",
+      "source": "Shanghai Metals Market (SMM)",
+      "url": "https://news.metal.com/newscontent/G3A6DH65WTFLKXJYEIRDLNUGHHEDSJEU2IJUMNY-china-rare-earth-oxides-2026-supply-demand-swings-2027-price-center-lower"
+    },
+    {
       "date": "2027-01-01",
       "region": "India",
       "topic": "E-waste",
@@ -390,16 +400,6 @@
       "why": "An integrated shred-to-cathode plant of this size would give Indian battery recyclers and EPR-obligated producers a large domestic outlet for black mass and recovered lithium, nickel and cobalt, at a time when export of battery waste is restricted.",
       "source": "Saur Energy",
       "url": "https://www.saurenergy.com/solar-energy-news/andhra-pradesh-attracts-3200-crore-battery-recycling-and-cathode-materials-investment-12911472"
-    },
-    {
-      "date": "2026-12-14",
-      "region": "India",
-      "topic": "Rare earths",
-      "title": "Midwest Energy opens India's first sintered NdFeB magnet plant in Hyderabad and plans 5,000 more tonnes by 2029",
-      "summary": "The Hyderabad unit starts with 500 tonnes a year of installed capacity, and the company plans to spend about ₹25 billion ($271 million) adding 2,000 tonnes in Telangana and 3,000 tonnes in Maharashtra by 2029. Its magnets currently sell at a 25% to 30% premium to Chinese prices, with feedstock imported from Indonesia and Sri Lanka and none sourced from China.",
-      "why": "A domestic magnet maker creates a local buyer for recycled neodymium and praseodymium, which matters for Indian recyclers looking to recover rare earths from e-waste and EV motors.",
-      "source": "Reuters via Business Standard",
-      "url": "https://www.business-standard.com/companies/news/midwest-energy-to-add-5-000-tonnes-of-rare-earth-magnet-capacity-by-2029-126121400598_1.html"
     }
   ]
 }
