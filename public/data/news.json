@@ -1,6 +1,36 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-01",
+      "region": "India",
+      "topic": "E-waste",
+      "title": "Bihar start-up Being Electro, praised in Mann Ki Baat, reaches about ₹3.5 crore turnover refurbishing electronics",
+      "summary": "Patna-based Being Electro, founded by Ranjana Raj in 2023 with ₹15 lakh of starting capital, now turns over about ₹3.5 crore a year and employs 10-15 people. PM Modi cited the venture in the 141st Mann Ki Baat episode on 27 December 2026; it earlier received ₹10 lakh under Startup Bihar.",
+      "why": "A national spotlight on refurbishment and reuse signals policy interest in extending device life, a channel that competes with and feeds formal e-waste recycling.",
+      "source": "ETV Bharat",
+      "url": "https://www.etvbharat.com/en/bharat/bihar-woman-builds-rs-3-dot-5-crore-business-out-of-e-waste-earns-pm-modi-praise-mann-ki-baat-enn26123102071"
+    },
+    {
+      "date": "2027-01-01",
+      "region": "World",
+      "topic": "Rare earths",
+      "title": "US defence rule barring Chinese-linked rare earth magnets takes effect, with waivers largely closed",
+      "summary": "From 1 January 2027, US defence contractors may not deliver NdFeB or SmCo magnets with Chinese, Russian, Iranian or North Korean links at any supply-chain stage, including mining. China makes about 93% of sintered NdFeB magnets, and a July 2026 executive order removed waivers unless a mitigation plan is accepted.",
+      "why": "Demand for traceable non-Chinese magnet feedstock raises the value of recycled rare earths, an opening for Indian magnet makers and recyclers building capacity.",
+      "source": "Mining South East Europe",
+      "url": "https://www.miningsee.eu/us-defence-ban-on-chinese-linked-rare-earth-magnets-takes-effect/"
+    },
+    {
+      "date": "2026-12-31",
+      "region": "World",
+      "topic": "Battery recycling",
+      "title": "Oregon's battery EPR law takes effect on 1 January 2027, with collection starting in 2029",
+      "summary": "Oregon's HB 4144 creates a statewide producer-funded battery recycling programme; the law took effect on 1 January 2027, but most requirements, including producer-funded drop-off sites and a garbage ban, begin on 1 January 2029. During 2027 the state environment department starts rulemaking and review of producer plans.",
+      "why": "Another US state adopting battery EPR shows the producer-pays model India uses spreading, shaping how global battery brands budget for collection obligations.",
+      "source": "Central Oregon Daily",
+      "url": "https://www.centraloregondaily.com/news/regional/oregon-battery-recycling-law-2027/article_55b1124c-8d0e-44aa-b71f-e6db8abbcb75.html"
+    },
     {
       "date": "2026-12-31",
       "region": "India",
@@ -370,36 +400,6 @@
       "why": "A domestic magnet maker creates a local buyer for recycled neodymium and praseodymium, which matters for Indian recyclers looking to recover rare earths from e-waste and EV motors.",
       "source": "Reuters via Business Standard",
       "url": "https://www.business-standard.com/companies/news/midwest-energy-to-add-5-000-tonnes-of-rare-earth-magnet-capacity-by-2029-126121400598_1.html"
-    },
-    {
-      "date": "2026-12-11",
-      "region": "India",
-      "topic": "E-waste",
-      "title": "ITU report holds up India's online EPR portal as a model but flags how little e-waste reaches formal recyclers",
-      "summary": "A new ITU report reviews India's E-Waste (Management) Rules, 2022, which cover 106 equipment categories and run registration, targets and certificate trading through CPCB's EPR portal. It cites official generation of 13.98 lakh tonnes in FY 2024-25 and notes that the headline 70.71% figure counts waste collected and processed, not metals actually recovered.",
-      "why": "International bodies are now benchmarking India's EPR system, and the gap between certificates and real collection is the weak point regulators and producers will be pressed on.",
-      "source": "The Policy Edge",
-      "url": "https://www.policyedge.in/p/itu-highlights-indias-digital-e-waste-system-and-the-challenge-of-getting-waste-to-recyclers"
-    },
-    {
-      "date": "2026-12-09",
-      "region": "World",
-      "topic": "Critical minerals",
-      "title": "EU names 19 more strategic raw material projects outside the bloc, 12 of them battery-related",
-      "summary": "The European Commission picked 19 projects in nine countries from 68 applications under the Critical Raw Materials Act; 12 cover battery materials, four are rare earth extraction and one is a recycling project. The EU now has 125 strategic projects, and the new overseas ones are expected to meet at least 35% of its projected 2030 demand for graphite, lithium and rare earths.",
-      "why": "Europe is locking in non-Chinese battery and rare earth supply with partner countries, a club India has yet to join as it builds its own critical-minerals pipeline.",
-      "source": "electrive",
-      "url": "https://www.electrive.com/2026/12/09/eu-designates-19-additional-strategic-raw-material-projects/"
-    },
-    {
-      "date": "2026-12-11",
-      "region": "World",
-      "topic": "Rare earths",
-      "title": "REEcycle makes its first mixed rare earth oxide from end-of-life magnets at its Duncan, Oklahoma demonstration plant",
-      "summary": "Independent lab tests showed about 92% net recovery and 98% oxide purity for neodymium, praseodymium, dysprosium and terbium recovered from old permanent magnets. The site is expected to make up to 12 tonnes a year of mixed oxide at full operation, after a $5.1 million Defense Production Act award.",
-      "why": "It shows US magnet-to-oxide recycling moving past the lab with defence money behind it, a benchmark for Indian recyclers eyeing magnet scrap under the critical mineral recycling scheme.",
-      "source": "Investing.com",
-      "url": "https://investing.com/news/company-news/reecycle-produces-rare-earth-oxide-at-oklahoma-facility-93CH-5082251"
     }
   ]
 }
